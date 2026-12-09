@@ -1,0 +1,65 @@
+item,valor_no_texto,valor_recalculado,confere,origem
+Fonte A (busca estruturada),879,879,sim,contagens_identificacao.json:A
+Fonte B (consultas temáticas),95,95,sim,contagens_identificacao.json:B
+Fonte C (adições dirigidas),35,35,sim,contagens_identificacao.json:C
+Entradas das três fontes,1009,1009,sim,contagens_identificacao.json:total_bruto
+Duplicatas removidas,78,78,sim,contagens_identificacao.json:duplicatas
+Registros únicos triados,931,931,sim,contagens_identificacao.json:unicos
+Excluídos X1 aplicação,221,221,sim,contagens_triagem.json:excluir|X1*
+Excluídos X2 representação,175,175,sim,contagens_triagem.json:excluir|X2*
+Excluídos X3 fora do tema,167,167,sim,contagens_triagem.json:excluir|X3*
+Excluídos (total),563,563,sim,"soma de X1, X2 e X3"
+Incluídos no mapa,368,368,sim,mapa.json:n_incluidos
+Funil fecha (únicos - excluídos = incluídos),368,368,sim,aritmética
+Incluídos com resumo,294,294,sim,mapa.json:com_resumo
+Fonte C entre os incluídos,35,35,sim,codificacao.csv:rotulo
+Fonte C também recuperados pela fonte A,19,19,sim,codificacao.csv:fonte
+Famílias: grafo,139,139,sim,mapa.json:familias
+Famílias: quantização,107,107,sim,mapa.json:familias
+Famílias: partição,82,82,sim,mapa.json:familias
+Famílias: hashing,77,77,sim,mapa.json:familias
+Famílias: árvore,47,47,sim,mapa.json:familias
+Eixo filtro,81,81,sim,mapa.json:dimensoes
+Eixo motor completo,55,55,sim,mapa.json:dimensoes
+Eixo atualização,40,40,sim,mapa.json:dimensoes
+Eixo ajuste,29,29,sim,mapa.json:dimensoes
+Eixo multimodal,25,25,sim,mapa.json:dimensoes
+Eixo relevância,5,5,sim,mapa.json:dimensoes
+Dados de imagem,75,75,sim,mapa.json:dimensoes
+Hardware específico,134,134,sim,mapa.json:dimensoes
+Estudos de avaliação ou benchmark,81,81,sim,mapa.json:tipos
+Revisões,15,15,sim,mapa.json:tipos
+Registros de 2025-2026,162,162,sim,codificacao.csv:ano
+Registros de 2016-2019,77,77,sim,mapa.json:periodos
+Registros de 2012-2015,7,7,sim,codificacao.csv:ano
+Escala de bilhões no resumo (>=10^9),39,39,sim,codificacao.csv:escala_log10
+Atualização x motor,6,6,sim,mapa.json:pares
+Atualização x multimodal,2,2,sim,mapa.json:pares
+Atualização x relevância,0,0,sim,mapa.json:pares
+Registros com 3 ou mais dos 5 eixos,4,4,sim,codificacao.csv
+Registros com 3 ou mais eixos (com filtro como 6º),13,13,sim,codificacao.csv
+Período 2016-19: motor (%),1,1,sim,mapa.json:periodos
+Período 2025-26: motor (%),24,24,sim,mapa.json:periodos
+Período 2016-19: atualização (%),4,4,sim,mapa.json:periodos
+Período 2025-26: atualização (%),18,18,sim,mapa.json:periodos
+Período 2016-19: ajuste (%),1,1,sim,mapa.json:periodos
+Período 2025-26: ajuste (%),14,14,sim,mapa.json:periodos
+Período 2025-26: multimodal (%),12,12,sim,mapa.json:periodos
+Período 2025-26: relevância (%),3,3,sim,mapa.json:periodos
+Ajuste em 2025-26 (de 29),22,22,sim,mapa.json:periodos
+Amostra 1: inclusões corretas,37,37,sim,validacao.json
+Amostra 2: inclusões corretas,35,35,sim,validacao.json
+Kappa motor (amostra 2),0.8,0.8,sim,validacao.json
+Kappa ajuste (amostra 2),0.68,0.68,sim,validacao.json
+Kappa multimodal (amostra 2),0.66,0.66,sim,validacao.json
+Kappa atualização (amostra 2),0.55,0.55,sim,validacao.json
+Atualização: positivos manual/regra,5/8,5/8,sim,validacao.json
+Decisões manuais de triagem (linhas do CSV),320,320,sim,triagem_revisao_manual.csv
+Decisões manuais de triagem (contagem do pipeline),320,320,sim,contagens_triagem.json:revisados_manualmente
+Varredura complementar: candidatos de atualização fora dos 40,18,18,sim,varredura_atualizacao_complementar.csv
+Varredura: que medem relevância além do vizinho exato,0,0,sim,varredura_atualizacao_complementar.csv
+Verificação manual: registros de atualização,40,40,sim,verificacao_atualizacao_relevancia.csv
+Verificação: que medem relevância além do vizinho exato,0,0,sim,verificacao_atualizacao_relevancia.csv
+Verificação: base = resumo,25,25,sim,verificacao_atualizacao_relevancia.csv
+Verificação: base = texto completo ou trechos,12,12,sim,verificacao_atualizacao_relevancia.csv
+Verificação: base = título e palavras-chave,3,3,sim,verificacao_atualizacao_relevancia.csv

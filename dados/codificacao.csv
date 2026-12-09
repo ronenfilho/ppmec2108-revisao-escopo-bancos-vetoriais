@@ -1,0 +1,369 @@
+chave,ano,titulo,fonte,rotulo,tem_resumo,fam_grafo,fam_partição,fam_quantização,fam_hashing,fam_árvore,motor,atualização,multimodal,filtro,relevância,ajuste,imagem,hardware,tipo_revisão,tipo_benchmark,escala_log10
+10.1109/tpami.2018.2889473,2018,Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs,A+B+C,hnsw,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1109/tkde.2019.2909204,2019,"Approximate Nearest Neighbor Search on High Dimensional Data — Experiments, Analyses, and Improvement",A+B,,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0
+10.14778/3303753.3303754,2019,Fast approximate nearest neighbor search with the navigating spreading-out graph,A+B,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9
+10.14778/3476249.3476255,2021,A comprehensive survey and experimental comparison of graph-based approximate nearest neighbor search,A+B+C,wang2021survey,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0
+10.1016/j.is.2019.02.006,2019,ANN-Benchmarks: A benchmarking tool for approximate nearest neighbor algorithms,A+B+C,annbenchmarks,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0
+10.1016/j.patcog.2019.106970,2019,Hierarchical Clustering-Based Graphs for Large Scale Approximate Nearest Neighbor Search,A+B,,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0
+10.1109/tpami.2018.2819978,2018,Ordinal Constraint Binary Coding for Approximate Nearest Neighbor Search,A+B,,1,0,0,1,1,0,0,0,0,1,0,0,1,1,0,1,0
+10.1145/3588908,2023,Efficient Approximate Nearest Neighbor Search in Multi-dimensional Databases,A+B,,1,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0
+10.1145/3654970,2024,RaBitQ: Quantizing High-Dimensional Vectors with a Theoretical Error Bound for Approximate Nearest Neighbor Search,A+B,,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.14778/3594512.3594527,2023,Towards Efficient Index Construction and Approximate Nearest Neighbor Search in High-Dimensional Spaces,A+B,,1,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0
+10.1109/tkde.2016.2597834,2016,Competitive Quantization for Approximate Nearest Neighbor Search,A,,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1016/j.neucom.2020.03.016,2020,Product quantization with dual codebooks for approximate nearest neighbor search,A+B,,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1109/icde53745.2022.00046,2022,GPU-accelerated Proximity Graph Approximate Nearest Neighbor Search and Construction,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0
+10.1145/3639324,2024,SeRF: Segment Graph for Range-Filtering Approximate Nearest Neighbor Search,A+B,,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0
+10.1109/tbdata.2022.3161156,2022,GGNN: Graph-Based GPU Nearest Neighbor Search,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0
+10.1109/tkde.2016.2535287,2016,K-Subspaces Quantization for Approximate Nearest Neighbor Search,A,,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1145/3511808.3557098,2022,Approximate Nearest Neighbor Search under Neural Similarity Metric for Large-Scale Recommendation,A,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1109/tip.2017.2729896,2017,Distributed Adaptive Binary Quantization for Fast Nearest Neighbor Search,A+B,,1,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,6
+10.1145/3698822,2024,Navigating Labels and Vectors: A Unified Approach to Filtered Approximate Nearest Neighbor Search,A+B+C,ung,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+10.1016/j.eswa.2023.120832,2023,Residual Vector Product Quantization for approximate nearest neighbor search,A+B,,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.14778/3725688.3725709,2025,Revisiting the Index Construction of Proximity Graph-Based Approximate Nearest Neighbor Search,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1145/3709730,2025,SymphonyQG: Towards Symphonious Integration of Quantization and Graph for Approximate Nearest Neighbor Search,A+B,,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1145/3725413,2025,Practical and Asymptotically Optimal Quantization of High-Dimensional Vectors in Euclidean Space for Approximate Nearest Neighbor Search,A,,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.14778/3681954.3681959,2024,RoarGraph: A Projected Bipartite Graph for Efficient Cross-Modal Approximate Nearest Neighbor Search,A+C,roargraph,1,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+10.1109/tc.2022.3155956,2022,Accelerating Large-Scale Graph-Based Nearest Neighbor Search on a Computational Storage Platform,A+B,,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,9
+10.1016/j.patrec.2019.04.017,2019,Quarter-Point Product Quantization for approximate nearest neighbor search,A+B,,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.14778/3665844.3665854,2024,DET-LSH: A Locality-Sensitive Hashing Scheme with Dynamic Encoding Tree for Approximate Nearest Neighbor Search,A+B,,1,0,1,0,1,1,0,0,0,0,0,1,0,0,0,0,0
+diskann: fast accurate billion-point nearest neighbor search,2019,DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node,A+B+C,diskann,1,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,9
+10.1145/3725399,2025,DIGRA: A Dynamic Graph Indexing for Approximate Nearest Neighbor Search with Range Filter,A+B+C,digra,1,1,0,0,0,1,0,1,0,1,0,0,1,0,0,0,0
+10.1016/j.ins.2023.119216,2023,A novel cell partition method by introducing Silhouette Coefficient for fast approximate nearest neighbor search,A,,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.14778/3748191.3748193,2025,Dynamic Range-Filtering Approximate Nearest Neighbor Search,A+B,,1,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0
+10.1145/3709693,2025,Graph-Based Vector Search: An Experimental Evaluation of the State-of-the-Art,A+B+C,azizi,1,1,0,0,0,0,0,1,0,0,0,0,0,0,1,1,9
+10.1007/s00778-024-00864-x,2024,Survey of vector database management systems,A+B+C,pan2024survey,0,0,0,1,0,0,1,0,0,1,0,0,0,1,1,0,0
+10.1145/3725401,2025,Efficient Dynamic Indexing for Range Filtered Approximate Nearest Neighbor Search,A+B,,1,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0
+10.14778/3717755.3717770,2024,UNIFY: Unified Index for Range Filtered Approximate Nearest Neighbors Search,A+B,,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+10.1145/3725325,2025,MIRAGE-ANNS: Mixed Approach Graph-based Indexing for Approximate Nearest Neighbor Search,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1007/s00778-022-00762-0,2022,Learning-based query optimization for multi-probe approximate nearest neighbor search,A,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1016/j.neucom.2015.11.104,2016,HDIdx: High-dimensional indexing for efficient approximate nearest neighbor search,A,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.3390/app8091676,2018,Associative Memories to Accelerate Approximate Nearest Neighbor Search,A,,1,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0
+10.1016/j.jpdc.2019.07.015,2019,A distributed approximate nearest neighbors algorithm for efficient large scale mean shift clustering,A,,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0
+hm-ann: efficient billion-point nearest neighbor search on h,2020,HM-ANN: Efficient Billion-Point Nearest Neighbor Search on Heterogeneous Memory.,A,,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,9
+10.1109/tmm.2018.2872898,2019,Double-Bit Quantization and Index Hashing for Nearest Neighbor Search,A,,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,1,0
+10.1002/cpe.5970,2020,Multiattribute approximate nearest neighbor search based on navigable small world graph,A,,1,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+10.1109/tip.2017.2695895,2017,Hash Bit Selection for Nearest Neighbor Search,A+B,,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+10.1016/j.is.2021.101807,2021,The role of local dimensionality measures in benchmarking nearest neighbor search,A,,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0
+10.1109/tip.2021.3130528,2021,Scalable Distributed Hashing for Approximate Nearest Neighbor Search,A+B,,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,1,0
+10.1016/j.neucom.2016.01.112,2016,Dynamic programming based optimized product quantization for approximate nearest neighbor search,A+B,,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+10.1016/j.neucom.2022.08.002,2022,Codebook-softened product quantization for high accuracy approximate nearest neighbor search,A,,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0
+10.1016/j.ins.2018.07.005,2018,Exploiting lower bounds to accelerate approximate nearest neighbor search on high-dimensional data,A,,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0
+10.1109/tpami.2019.2907086,2019,Learning to Index for Nearest Neighbor Search,A+B,,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,9
+10.14778/3750601.3750624,2025,VSAG: An Optimized Search Framework for Graph-Based Approximate Nearest Neighbor Search,A,,1,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+10.1145/3749160,2025,DARTH: Declarative Recall Through Early Termination for Approximate Nearest Neighbor Search,A,,1,1,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+10.1109/mdm55031.2022.00045,2022,Optimizing Graph-based Approximate Nearest Neighbor Search: Stronger and Smarter,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1109/tkde.2024.3408815,2024,Optimizing the Number of Clusters for Billion-Scale Quantization-Based Nearest Neighbor Search,A,,1,0,1,1,0,0,0,0,0,0,0,1,1,0,0,1,9
+10.1109/tpami.2018.2853161,2018,Distance Encoded Product Quantization for Approximate K-Nearest Neighbor Search in High-Dimensional Space,A+B,,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0
+10.14778/3712221.3712244,2024,Efficient Data-Aware Distance Comparison Operations for High-Dimensional Approximate Nearest Neighbor Search,A,,1,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1109/tmm.2016.2625260,2016,Scalable Image Retrieval by Sparse Product Quantization,A+B,,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0
+10.1155/2022/4364252,2022,Accumulative Quantization for Approximate Nearest Neighbor Search,A,,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0
+10.3390/electronics11142236,2022,Approximate Nearest Neighbor Search Using Enhanced Accumulative Quantization,A,,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0
+10.1145/3769763,2025,Attribute Filtering in Approximate Nearest Neighbor Search: An In-depth Experimental Study,A+B+C,attrfilter,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,6
+10.1109/tpami.2019.2925347,2019,Asymmetric Mapping Quantization for Nearest Neighbor Search,A,,1,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0
+10.1109/lca.2025.3570235,2025,Cosmos: A CXL-Based Full In-Memory System for Approximate Nearest Neighbor Search,A,,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,9
+10.1016/j.patcog.2019.107082,2019,Efficient nearest neighbor search in high dimensional hamming space,A,,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+10.1016/j.ins.2022.06.086,2022,A new fast inverted file-based algorithm for approximate nearest neighbor search without accuracy reduction,A,,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1145/3589777,2023,High-Throughput Vector Similarity Search in Knowledge Graphs,A,,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+10.1007/s11704-018-7049-5,2019,Optimized high order product quantization for approximate nearest neighbors search,A,,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1016/j.future.2024.03.002,2024,ANNProof: Building a verifiable and efficient outsourced approximate nearest neighbor search system on blockchain,A+B,,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+10.1109/tvlsi.2025.3544342,2025,An Efficient FPGA Implementation of Approximate Nearest Neighbor Search,A,,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1609/aaai.v31i1.10906,2017,Ordinal Constrained Binary Code Learning for Nearest Neighbor Search,A,,1,1,0,1,1,0,0,0,0,1,0,0,1,0,0,1,0
+10.1007/s00521-023-08920-3,2023,Quantization to speedup approximate nearest neighbor search,A,,1,1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1137/15m1026377,2016,Parallel Algorithms for Nearest Neighbor Search Problems in High Dimensions,A,,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,9
+10.1145/3698814,2024,iRangeGraph: Improvising Range-dedicated Graphs for Range-filtering Nearest Neighbor Search,A,,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0
+10.3390/bdcc9100254,2025,Fast Adaptive Approximate Nearest Neighbor Search with Cluster-Shaped Indices,A+B,,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,9
+10.1109/icassp43922.2022.9746589,2022,ARM 4-BIT PQ: SIMD-Based Acceleration for Approximate Nearest Neighbor Search on ARM,A,,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1145/3639269,2024,Starling: An I/O-Efficient Disk-Resident Graph Index Framework for High-Dimensional Vector Similarity Search on Data Segment,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,6
+10.1016/j.jpdc.2020.11.004,2020,Hybrid KNN-join: Parallel nearest neighbor searches exploiting CPU and GPU architectural features,A,,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1007/s11760-025-04030-w,2025,Approximate nearest neighbor search by cyclic hierarchical product quantization,A,,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.3169/mta.6.2,2017,[Invited Paper] A Survey of Product Quantization,A+B,,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0
+10.14778/3748191.3748212,2025,Accelerating Approximate Nearest Neighbor Search in Hierarchical Graphs: Efficient Level Navigation with Shortcuts,A+B,,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0
+10.1109/tcc.2020.3009961,2020,QuickN: Practical and Secure Nearest Neighbor Search on Encrypted Large-Scale Data,A,,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+10.1609/aaai.v32i1.11752,2018,Product Quantized Translation for Fast Nearest Neighbor Search,A,,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0
+10.1145/3725333,2025,PDX: A Data Layout for Vector Similarity Search,A+B+C,pdx,1,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1145/3769783,2025,Dynamically Detect and Fix Hardness for Efficient Approximate Nearest Neighbor Search,A+B,,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
+10.1016/j.engappai.2025.110742,2025,DF-LSH: An efficient Double Filters Locality Sensitive Hashing for approximate nearest neighbor search,A,,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0
+10.1186/s13638-018-1221-3,2018,OPRCP: approximate nearest neighbor binary search algorithm for hybrid data over WMSN blockchain,A+B,,1,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,0
+10.1007/s10994-021-06124-1,2022,Fast spectral analysis for approximate nearest neighbor search,A,,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+10.1016/j.neucom.2020.04.026,2020,Mean-removed product quantization for large-scale image retrieval,A,,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0
+10.1109/access.2023.3321457,2023,Secure Cloud-Aided Approximate Nearest Neighbor Search on High-Dimensional Data,A,,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+10.1007/s10462-017-9591-1,2017,A comparative study of hash based approximate nearest neighbor learning and its application in image retrieval,A,,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,1,0
+10.1145/3769786,2025,Efficient Approximate Nearest Neighbor Search via Hemi-Sphere Centroids Graph,A,,1,1,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0
+10.1609/aaai.v31i1.11204,2017,Boosting Complementary Hash Tables for Fast Nearest Neighbor Search,A,,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+10.1145/3736716,2025,Graph Based K-Nearest Neighbor Search Revisited,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1109/tpami.2019.2902391,2019,Online Nearest Neighbor Search Using Hamming Weight Trees,A,,1,0,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0
+10.1109/tc.2026.3671718,2026,Proxima: Near-Storage Acceleration for Graph-Based Approximate Nearest Neighbor Search in 3D NAND,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.14778/3717755.3717760,2024,GTI: Graph-Based Tree Index with Logarithm Updates for Nearest Neighbor Search in High-Dimensional Spaces,A,,1,1,0,1,1,1,0,1,0,0,0,0,0,0,0,0,0
+10.1145/3639471,2024,Bridging Software-Hardware for CXL Memory Disaggregation in Billion-Scale Nearest Neighbor Search,A,,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,9
+10.1609/aaai.v26i1.8208,2021,Double-Bit Quantization for Hashing,A,,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+10.1016/j.sysarc.2026.103771,2026,CD-ANN: Scalable Approximate Nearest Neighbor search on client-side devices,A,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.3390/info10060190,2019,Multi-PQTable for Approximate Nearest-Neighbor Search,A,,1,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0
+10.1109/lsp.2024.3427696,2024,Learning Adaptive Hypersphere: Boosting Efficiency on Approximate Nearest Neighbor Search,A,,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1016/j.image.2019.08.009,2019,A supervised learning to index model for approximate nearest neighbor image retrieval,A,,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0
+10.14778/3772181.3772184,2025,ConANN: Conformal Approximate Nearest Neighbor Search,A+B,,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+10.1109/iccv48922.2021.01199,2021,Product Quantizer Aware Inverted Index for Scalable Nearest Neighbor Search,A,,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1109/tmm.2016.2617089,2016,Online Variable Coding Length Product Quantization for Fast Nearest Neighbor Search in Mobile Retrieval,A+B,,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0
+10.4230/lipics.wads.2025.45,2025,Fast Kd-Trees for the Kullback-Leibler Divergence and Other Decomposable Bregman Divergences,A,,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0
+10.1109/bigdata55660.2022.10020464,2022,Hybrid Approximate Nearest Neighbor Indexing and Search (HANNIS) for Large Descriptor Databases,A,,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+10.1145/3488377,2021,Hierarchical Satellite System Graph for Approximate Nearest Neighbor Search on Big Data,A,,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.3390/app152111540,2025,Reference-Vector Removed Product Quantization for Approximate Nearest Neighbor Search,A,,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1109/access.2019.2900730,2019,A New Cell-Level Search Based Non-Exhaustive Approximate Nearest Neighbor (ANN) Search Algorithm in the Framework of Product Quantization,A,,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1016/j.is.2016.03.003,2016,Singleton indexes for nearest neighbor search,A,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.14778/3685800.3685805,2024,SingleStore-V: An Integrated Vector Database System in SingleStore,A+B,,1,0,0,0,0,0,1,0,0,1,0,0,0,1,0,1,0
+10.1145/3709679,2025,DEG: Efficient Hybrid Vector Search Using the Dynamic Edge Navigation Graph,A+B+C,deg,1,1,0,0,0,0,0,0,1,0,0,0,1,1,0,0,0
+10.3724/sp.j.1089.2022.18931,2022,Codewords-Expanded Enhanced Residual Vector Quantization for Approximate Nearest Neighbor Search,A,,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0
+10.1007/s11042-018-6059-5,2018,Effective product quantization-based indexing for nearest neighbor search,A,,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+10.14778/3750601.3750619,2025,GaussDB-Vector: A Large-Scale Persistent Real-Time Vector Database for LLM Applications,A+B+C,gaussdb,1,1,0,1,0,0,1,1,0,1,0,0,0,1,0,0,0
+10.1007/s11042-016-4023-9,2016,Fast additive quantization for vector compression in nearest neighbor search,A,,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1145/3769843,2025,WoW: A Window-to-Window Incremental Index for Range-Filtering Approximate Nearest Neighbor Search,A,,1,1,0,0,0,0,0,1,0,1,0,0,0,1,0,0,0
+10.1109/lsp.2019.2907777,2019,General Distributed Hash Learning on Image Descriptors for $k$-Nearest Neighbor Search,A,,1,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0,0
+10.14778/3828612.3828634,2026,Sparse Neighborhood Graph-Based Approximate Nearest Neighbor Search Revisited: Theoretical Analysis and Optimization,A,,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,9
+10.1016/j.jpdc.2018.11.009,2018,Large-scale parallel similarity search with Product Quantization for online multimedia services,A,,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.2478/popets-2021-0084,2021,"Privacy-Preserving Approximate k-Nearest-Neighbors Search that Hides Access, Query and Volume Patterns",A,,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+10.14778/3801059.3801067,2026,JHQ: Johnson-Lindenstrauss Enhanced Hierarchical Quantization for High-Dimensional Approximate Nearest Neighbor Search,A,,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0
+10.1109/tkde.2018.2817526,2018,Online Product Quantization,A+B,,1,0,0,1,1,0,0,1,0,1,0,0,0,0,0,0,0
+10.1145/3769825,2025,Scalable Graph Indexing using GPUs for Approximate Nearest Neighbor Search,A,,1,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
+10.1109/lsp.2024.3509333,2024,Cluster Guided Truncated Hashing for Enhanced Approximate Nearest Neighbor Search,A,,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0
+10.1016/j.inffus.2023.101979,2023,SWINN: Efficient nearest neighbor search in sliding windows using graphs,A,,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+10.30574/ijsra.2022.7.2.0334,2022,Harnessing vector databases: A comprehensive analysis of their role across industries,A+B,,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0
+10.1016/j.ins.2020.08.054,2020,Random projection-based auxiliary information can improve tree-based nearest neighbor search,A,,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+10.1016/j.future.2019.04.033,2019,Vector and line quantization for billion-scale similarity search on GPUs,A,,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,1,9
+10.1007/s11042-020-10262-4,2021,Bag of indexes: a multi-index scheme for efficient approximate nearest neighbor search,A,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1016/j.knosys.2022.108757,2022,Neighborhood-Exact Nearest Neighbor Search for face retrieval,A,,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+10.1631/fitee.1700833,2019,Vector quantization: a review,A,,1,0,0,1,1,1,0,0,0,0,0,0,1,0,1,0,0
+10.1109/tpami.2018.2835468,2018,Composite Quantization,A,,1,0,1,1,0,0,0,0,0,1,0,0,0,0,0,1,0
+10.1109/tmm.2017.2692181,2017,Generalized Residual Vector Quantization and Aggregating Tree for Large Scale Search,A,,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1,1,9
+10.1145/3659580,2024,Rank-based Hashing for Effective and Efficient Nearest Neighbor Search for Image Retrieval,A,,1,1,0,0,1,1,0,0,0,0,0,0,1,0,0,1,0
+10.1145/3512767,2022,Reinforcement Routing on Proximity Graph for Efficient Recommendation,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1016/j.cag.2016.03.006,2016,Spatial sorting: An efficient strategy for approximate nearest neighbor searching,A+B,,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+10.1016/j.jpdc.2018.01.005,2018,A survey of real-time approximate nearest neighbor query over streaming data for fog computing,A,,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0
+10.1109/tmm.2017.2697824,2017,Compact Hash Codes for Efficient Visual Descriptors Retrieval in Large Scale Databases,A,,1,0,1,0,1,0,1,0,0,0,0,0,1,0,0,0,9
+10.1609/aaai.v32i1.12138,2018,Fast Approximate Nearest Neighbor Search via k-Diverse Nearest Neighbor Graph,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1016/j.knosys.2021.107305,2021,Two-stage routing with optimized guided search and greedy algorithm on proximity graph,A,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1016/j.neucom.2019.06.053,2019,A fast online spherical hashing method based on data sampling for large scale image retrieval,A,,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0
+10.1007/s11042-023-14825-z,2023,An efficient indexing technique for billion-scale nearest neighbor search,A,,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,9
+10.14778/3750601.3750700,2025,Filtered Vector Search: State-of-the-Art and Research Opportunities,A,,1,1,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0
+10.1002/int.22692,2021,Accelerating exact nearest neighbor search in high dimensional Euclidean space via block vectors,A,,1,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0
+10.1109/bigdata55660.2022.10021048,2022,Evaluating Hybrid Approximate Nearest Neighbor Indexing and Search (HANNIS) for High-dimensional Image Feature Search,A,,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+10.14778/3749646.3749724,2025,Turbocharging Vector Databases Using Modern SSDs,A+B,,1,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0
+10.1145/3511808.3557610,2022,HQANN: Efficient and Robust Similarity Search for Hybrid Queries with Structured and Unstructured Constraints,A,,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+10.14778/3725688.3725696,2025,Unleashing Graph Partitioning for Large-Scale Nearest Neighbor Search,A,,1,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,9
+10.3390/app151910554,2025,P-HNSW: Crash-Consistent HNSW for Vector Databases on Persistent Memory,A,,1,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0
+10.1109/icde53745.2022.00268,2022,Fast Adaptive Similarity Search through Variance-Aware Quantization,A,,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,1,0
+10.1109/tbdata.2025.3581085,2025,BANG: Billion-Scale Approximate Nearest Neighbour Search Using a Single GPU,A,,1,1,1,0,0,0,0,0,0,1,0,0,1,1,0,0,9
+10.1145/3805634,2026,d-HNSW: A High-performance Vector Search Engine on Disaggregated Memory,A,,1,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0
+10.1016/j.micpro.2024.105089,2024,Optimized k-Nearest neighbors search implementation on resource-constrained FPGA platforms,A,,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1145/3725349,2025,RWalks: Random Walks as Attribute Diffusers for Filtered Vector Search,A+B,,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,6
+10.1016/j.jisa.2022.103335,2022,Efficient Privacy-preserving Non-exhaustive Nearest Neighbor Search of large-scale databases,A,,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+10.1109/tpami.2019.2952606,2019,Quicker ADC : Unlocking the Hidden Potential of Product Quantization With SIMD,A,,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1145/3793926,2026,Achieving Low-Latency Graph-Based Vector Search via Aligning Best-First Search Algorithm with SSD,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,9
+10.14778/3749646.3749725,2025,SIEVE: Effective Filtered Vector Search with Collection of Indexes,A,,1,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0
+10.14778/3746405.3746427,2025,HAKES : Scalable Vector Database for Embedding Search Service,A,,1,1,0,0,0,0,1,0,0,1,0,1,0,1,0,0,0
+10.1016/j.compeleceng.2021.107002,2021,Hierarchical quantization for billion-scale similarity retrieval on GPUs,A,,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,9
+10.1609/aaai.v32i1.11294,2018,Distributed Composite Quantization,A,,1,0,0,1,1,0,0,0,0,1,0,0,1,1,0,0,0
+10.14778/3734839.3734860,2025,Wolverine: Highly Efficient Monotonic Search Path Repair for Graph-Based ANN Index Updates,A+C,wolverine,1,1,0,0,0,0,0,1,0,0,0,0,0,1,0,1,0
+10.1109/access.2025.3559478,2025,Enhancing SR-Tree for Nearest Neighbor Search,A,,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
+10.1145/3725403,2025,Fast Approximate Similarity Join in Vector Databases,A,,1,1,0,0,0,0,1,0,0,0,0,0,1,1,0,0,0
+10.1109/tcsvt.2017.2759277,2017,Distribution Sensitive Product Quantization,A,,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1609/aaai.v30i1.10098,2016,Affinity Preserving Quantization for Hashing: A Vector Quantization Approach to Learning Compact Binary Codes,A,,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+10.1007/s10044-020-00946-w,2021,A scalable solution to the nearest neighbor search problem through local-search methods on neighbor graphs,A,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.14778/3415478.3415541,2020,AnalyticDB-V,A,,1,0,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0
+random projections with asymmetric quantization,2019,Random Projections with Asymmetric Quantization,A,,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.53022/oarjet.2024.7.1.0043,2024,Vector Databases,A,,1,0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+10.14778/3749646.3749655,2025,Fast Graph Vector Search via Hardware Acceleration and Delayed-Synchronization Traversal,A,,1,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0
+10.1109/tkde.2023.3295831,2023,DB-LSH 2.0: Locality-Sensitive Hashing With Query-Based Dynamic Bucketing,A,,1,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+10.1016/j.sysarc.2025.103514,2025,GHVSA: Graph-based high-dimensional vector search accelerator,A,,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1109/tip.2023.3261755,2023,Revisiting Multi-Codebook Quantization,A,,1,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0
+10.1145/3786639,2026,Distribution-Aware Exploration for Adaptive HNSW Search,A,,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+10.14778/3778092.3778108,2025,A Topology-Aware Localized Update Strategy for Graph-Based ANN Index,A,,1,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
+10.14778/3725688.3725692,2025,VStream: A Distributed Streaming Vector Search System,A,,1,0,1,0,0,0,1,1,0,0,0,0,0,1,0,0,0
+10.1109/tpami.2021.3067706,2021,"High Dimensional Similarity Search with Satellite System Graph: Efficiency, Scalability, and Unindexed Query Compatibility",A,,1,1,0,0,0,0,0,0,0,0,0,1,0,1,0,1,0
+10.1016/j.neucom.2016.04.061,2016,Parametric and nonparametric residual vector quantization optimizations for ANN search,A,,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1609/aaai.v26i1.8199,2021,Random Projection with Filtering for Nearly Duplicate Search,A,,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0
+10.14778/3750601.3750674,2025,FedVSE: A Privacy-Preserving and Efficient Vector Search Engine for Federated Databases,A,,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0
+10.1145/3709712,2025,Parallel kd-tree with Batch Updates,A,,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
+robust iterative quantization for efficient l p -norm simila,2016,Robust iterative quantization for efficient l p -norm similarity search,A,,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,0
+10.1145/3654923,2024,ACORN: Performant and Predicate-Agnostic Search Over Vector Embeddings and Structured Data,A+C,acorn,1,1,0,0,0,0,0,0,1,1,0,0,1,0,0,1,0
+10.1109/icde53745.2022.00214,2022,DB-LSH: Locality-Sensitive Hashing with Query-based Dynamic Bucketing,A,,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+10.1145/3802011,2026,An In-Depth Study of Filter-Agnostic Vector Search on a PostgreSQL Database System: [Experiments & Analysis],A,,1,1,1,0,0,0,1,0,0,1,0,0,0,0,0,1,0
+10.3390/signals2020021,2021,Efficient Retrieval of Music Recordings Using Graph-Based Index Structures,A,,1,1,0,0,0,1,0,0,0,0,0,0,1,1,0,0,0
+10.14778/3750601.3750635,2025,"Cost-Effective, Low Latency Vector Search with Azure Cosmos DB",A,,1,1,1,0,0,1,1,0,0,0,0,0,0,1,0,0,9
+10.3390/s25206461,2025,ON-NSW: Accelerating High-Dimensional Vector Search on Edge Devices with GPU-Optimized NSW,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.14778/3503585.3503594,2021,LANNS,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8
+10.1016/j.patcog.2020.107409,2020,Scale balance for prototype-based binary quantization,A,,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+10.1145/3786650,2026,Fast-Convergent Proximity Graphs for Approximate Nearest Neighbor Search,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.14778/3489496.3489506,2021,HVS,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1145/3786690,2026,Reveal Hidden Pitfalls and Navigate Next Generation of Vector Similarity Search from Task-Centric Views: [Experiments & Analysis],A+C,iceberg,1,0,0,0,0,1,0,0,0,0,1,1,1,0,0,1,8
+10.1145/3656643,2024,PQA: Exploring the Potential of Product Quantization in DNN Hardware Acceleration,A,,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0
+10.1016/j.ipm.2025.104101,2025,MQRLD: A multimodal data retrieval platform with query-aware feature representation and learned index based on data lake,A,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+10.3390/app16020853,2026,Pyramid Product Quantization for Approximate Nearest Neighbor Search,A,,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.14778/3424573.3424580,2020,DeltaPQ,A,,1,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0
+10.1016/j.sysarc.2026.103897,2026,BAGS: A Bit-Partitioned Quantization-Aware Architecture for Accelerating Graph-based Approximate Nearest Neighbor Search,A,,0,1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1016/j.patrec.2017.11.018,2017,Multi-bit quantization based on neighboring structure preservation,A,,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+10.3390/jimaging12020055,2026,Capacity-Limited Failure in Approximate Nearest Neighbor Search on Image Embedding Spaces,A,,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+10.1007/s11280-025-01389-1,2025,BraveANN: Robust Approximate Nearest Neighbor Search for Billion-Scale Vectors,A,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9
+10.20535/srit.2308-8893.2023.4.05,2023,Semi-supervised inverted file index approach for approximate nearest neighbor search,A,,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+10.14778/3718057.3718078,2025,BigVectorBench: Heterogeneous Data Embedding and Compound Queries are Essential in Evaluating Vector Databases,A,,1,0,0,0,0,0,1,0,1,1,0,0,0,0,0,1,0
+10.1145/3786651,2026,FGIM: a Fast Graph-based Indexes Merging Framework for Approximate Nearest Neighbor Search,A,,1,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
+10.54691/eacstn55,2025,Strategies for Improving Vector Database Performance through Algorithm Optimization,A,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+10.14778/3204028.3204034,2018,HD-index,A,,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,9
+10.14778/3836663.3836728,2026,ANNiE: A Learned Query Cost Estimator for Graph-Based Approximate Nearest Neighbor Search,A,,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
+10.17586/2226-1494-2025-25-2-339-344,2025,Vector search using method of clustering using ensemble of oblivious trees,A,,1,0,0,0,1,1,0,0,1,0,0,0,0,1,0,0,0
+10.14778/3828612.3828642,2026,HEXA: A Disjoint-Subgraph-Based Indexing Framework for Approximate Nearest Neighbor Search at Billion Scale,A,,1,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,9
+10.1109/tkde.2026.3726767,2026,EnhanceGraph: A Continuously Enhanced Graph-based Index for High-dimensional Approximate Nearest Neighbor Search,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1145/3802120,2026,Through the Lens of Hubness: A Revisit on Graph-Based Approximate Nearest Neighbor Search: [Experiments & Analysis],A,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6
+10.1016/j.jpdc.2025.105066,2025,IMI-GPU: Inverted multi-index for billion-scale approximate nearest neighbor search with GPUs,A,,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,9
+10.14778/3778092.3778101,2025,RED-ANNS: An RDMA-Enabled Distributed Framework for Graph-Based Approximate Nearest Neighbor Search,A,,1,1,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0
+10.11834/jig.170297,2018,Applying multi-index additive quantization encoding method for approximate nearest neighbor search,A,,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0
+10.1109/lca.2025.3596970,2025,CABANA : Cluster-Aware Query Batching for Accelerating Billion-Scale ANNS With Intel AMX,A,,1,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,9
+【invited short survey】 a survey on approximate nearest neigh,2016,【Invited Short Survey】 A Survey on Approximate Nearest Neighbor Search Methods using Product Quantization,A,,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0
+10.1007/s10115-023-01899-2,2023,Accelerating massive queries of approximate nearest neighbor search on high-dimensional data,A,,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1109/tkde.2026.3700562,2026,ANN-Cache: Accelerating Approximate Nearest Neighbor Search via Caching,A,,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,7
+10.14778/3836663.3836694,2026,CONDA: A Connectivity-Aware Dynamic Index for Approximate Nearest Neighbor Search over Evolving Data,A,,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+10.14778/3828612.3828636,2026,RNSG: A Range-Aware Graph Index for Efficient Range-Filtered Approximate Nearest Neighbor Search,A,,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+10.14778/3801059.3801064,2026,I/O Optimizations for Graph-Based Disk-Resident Approximate Nearest Neighbor Search: A Design Space Exploration,A,,1,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0
+10.1117/12.2652299,2022,NDANN: efficient SSD-based approximate nearest neighbor search through navigation,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,9
+10.3390/math14122046,2026,Data-Aware Locality-Sensitive Hashing with Theoretical Guarantees for Approximate Nearest Neighbor Search,A,,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,0
+10.1016/j.patcog.2019.107040,2019,Learning binary code for fast nearest subspace search,A,,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0
+10.1145/3709743,2025,Tribase: A Vector Data Query Engine for Reliable and Lossless Pruning Compression using Triangle Inequalities,A,,1,0,1,1,0,0,1,0,0,0,0,0,0,1,0,0,0
+10.1109/access.2026.3689333,2026,TTVI: A Two-Tier Vector Index for Low-WAL Approximate Nearest Neighbor Search in Databases,A,,1,1,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0
+10.1109/tmm.2021.3073811,2021,Approximate k-NN Graph Construction: A Generic Online Approach,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.14778/3836663.3836701,2026,GPU-Native Approximate Nearest Neighbor Search with IVF-RaBitQ: Fast Index Build and Search,A,,1,1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.14778/3836663.3836675,2026,QBAT: Model-Based Query Budget Autotuner for Clustering-Based Approximate Nearest Neighbor Search,A,,1,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0
+10.14778/3836663.3836702,2026,BBC: Improving Large- k Approximate Nearest Neighbor Search with a Bucket-Based Result Collector,A,,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.14778/3836663.3836716,2026,CGIF: Combining Proximity Graphs and Inverted Files for Efficient Filtered Vector Search over Arbitrary Predicates,A,,1,1,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+10.1109/tcsvt.2020.2966541,2020,Towards Large-Scale Object Instance Search: A Multi-Block N-Ary Trie,A,,1,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,8
+10.1145/3769824,2025,SAQ: Pushing the Limits of Vector Quantization through Code Adjustment and Dimension Segmentation,A,,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1109/tcyb.2018.2816791,2018,Distributed Graph Hashing,A,,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,1,0
+10.1016/j.mex.2026.104151,2026,Implementation and experimental evaluation of mint for workload-aware approximate nearest neighbor index tuning in multi-vector databases,A,,1,1,0,0,0,0,1,0,1,1,0,1,1,0,0,1,0
+10.1134/s105466182570141x,2026,Hybrid Block Balanced Searches for Nearest Neighbors,A,,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+10.1016/j.jpdc.2020.10.001,2020,Online multimedia retrieval on CPU–GPU platforms with adaptive work partition,A,,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1145/3488560.3498425,2022,GraSP,A,,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+10.1145/3725260,2025,Accelerating Graph Indexing for ANNS on Modern CPUs,A,,1,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,9
+10.55041/ijsrem29660,2024,"Advancements in Vector Indexing Techniques: KD-Trees, HNSW, and Product Quantization for Vector Databases",A,,1,1,0,1,0,1,1,0,0,0,0,0,0,0,0,1,0
+10.1609/icaps.v35i1.36113,2025,Instance-based Approximation Guarantees for Graph-based Nearest Neighbor Search,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1145/2990504,2016,Approximate Asymmetric Search for Binary Embedding Codes,A,,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,1,9
+10.3389/fcomp.2026.1819991,2026,A unified benchmarking framework for vector databases in scalable embedding-based image retrieval systems,A+C,ramasubbareddy,1,0,1,1,0,0,1,0,1,0,0,0,1,0,0,1,0
+10.14778/3397230.3397240,2020,VHP,A,,1,0,1,0,1,1,0,0,0,0,0,0,0,1,0,0,9
+10.1016/j.procs.2025.09.495,2025,FuseRank: Filtered Vector Search in Multimodal Structured Data,A,,1,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0
+10.1145/3802045,2026,Efficient Index Layout and Search Strategy for Large-scale High-dimensional Vector Similarity Search,A,,1,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.14778/3797919.3797931,2026,Quantization Meets Projection: A Happy Marriage for Approximate k-Nearest Neighbor Search,A,,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1109/tkde.2026.3709125,2026,Versatile Sketch-Based Attribute Filtering for Hybrid Vector Search,A,,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0
+10.1109/tcsvt.2018.2869921,2018,Improved Search in Hamming Space Using Deep Multi-Index Hashing,A,,1,0,1,0,1,0,0,0,0,1,0,0,1,1,0,1,0
+10.1109/tbdata.2017.2740954,2017,Secure Nearest Neighbors Query for High-Dimensional Vectors in Outsourced Environments,A,,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+10.1145/3802125,2026,VecBench: A Controllable Benchmark for Filtered Vector Search: [Experiments & Analysis],A,,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0,1,6
+10.1007/s11042-016-3677-7,2016,Employing GPU architectures for permutation-based indexing,A,,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0
+10.1145/3749189,2025,VecFlow: A High-Performance Vector Data Management System for Filtered-Search on GPUs,A,,1,1,0,0,0,0,1,0,0,1,0,0,0,1,0,0,6
+10.14445/22312803/ijctt-v36p118,2016,A Survey: Over Various Hashing Techniques Which Provide Nearest Neighbor Search in Large Scale Data,A,,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0
+10.1007/s11042-015-3217-x,2016,Accelerated Manhattan hashing via bit-remapping with location information,A,,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0
+10.1007/s41019-025-00343-5,2026,MiniRFANN: Range-Filtered Approximate Vector Similarity Search on Edge Devices,A,,1,0,0,1,0,1,0,0,0,1,0,0,0,1,0,1,0
+10.14778/3554821.3554865,2022,Satellite image search in AgoraEO,A,,1,0,0,0,1,0,0,0,0,1,0,0,1,0,0,0,0
+10.14778/3827998.3828025,2026,SQL-Native Vector Search at Billion Scale in Presto,A,,1,1,1,0,0,0,1,0,0,1,1,0,1,1,0,1,9
+10.1016/j.neucom.2016.05.095,2016,Efficient indexing of binary LSH for high dimensional nearest neighbor,A,,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+10.1016/j.patrec.2018.04.027,2018,Optimized projection for hashing,A,,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0
+10.22266/ijies2025.0831.45,2025,Optimizing Approximate Nearest Neighbour-Based Dense Retrieval for Efficient Passage Ranking with Query Expansion,A,,1,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0
+10.1145/3802069,2026,GPS: Revisiting the Data Layout for Disk-based High-Dimensional Vector Search,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.14778/3819518.3819534,2026,Harmonizing Efficiency and Accuracy in Filtered Vector Search,A,,1,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+10.1145/3786635,2026,Curator: Efficient Vector Search with Low-Selectivity Filters,A,,1,1,1,0,0,1,0,1,0,1,0,0,0,0,0,0,0
+10.14778/3796195.3796216,2026,SVFusion: A CPU-GPU Co-Processing Architecture for Large-Scale Real-Time Vector Search,A,,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
+10.21655/ijsi.1673-7288.00373,2026,GoVector: I/O-efficient Caching Strategy for High-dimensional Vector Nearest Neighbor Search,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1109/aemcse50948.2020.00022,2020,Fast Search of Massive High-Dimensional Vectors Similarity,A,,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.55164/ajstr.v25i3.247183,2022,Improving Cluster-Based Index Structure for Approximate Nearest Neighbor Graph Search by Deep Learning-Based Hill-Climbing,A,,1,0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0
+10.54216/jcim.170211,2025,Vector Search in Large Language Models: Experimental Evaluation with MongoDB Atlas,A,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+10.14778/3749646.3749704,2025,NaviX: A Native Vector Index Design for Graph DBMSs With Robust Predicate-Agnostic Search Performance,A,,1,1,0,0,0,0,1,0,0,1,0,0,0,1,0,0,0
+10.1007/s10844-026-01064-5,2026,VecCard: a learned cardinality estimator for predicate filtering queries on vector databases,A,,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0
+10.1016/j.ins.2026.123077,2026,LACK: Adaptive k-means clustering with learning-augmented policy for approximate K nearest neighbor search,A,,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1002/cpe.6355,2021,Toward more efficient locality‐sensitive hashing via constructing novel hash function cluster,A,,1,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0
+10.1109/tkde.2022.3231781,2022,Cover Trees Revisited: Exploiting Unused Distance and Direction Information,A,,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
+sustainable and efficient vector search solutions: a compara,2024,Sustainable and Efficient Vector Search Solutions: A Comparative Analysis of Quantization Techniques on Multilingual Text Embeddings,A,,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+10.14778/3773749.3773757,2025,An Experimental Evaluation of Hybrid Querying on Vectors,A,,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,6
+10.1145/3769838,2025,TRIM: Accelerating High-Dimensional Vector Similarity Search with Enhanced Triangle-Inequality-Based Pruning,A,,1,1,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0
+10.1007/s11042-022-12248-w,2022,A genetic programming approach for searching on nearest neighbors graphs,A,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.14778/3579075.3579084,2023,FARGO: Fast Maximum Inner Product Search via Global Multi-Probing,A,,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+10.3390/app151810139,2025,Parallel Approaches for SNN-Based Nearest Neighbor Search in High-Dimensional Embedding Spaces: Application to Face Recognition,A,,1,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0
+10.21655/ijsi.1673-7288.00372,2026,Efficient Updating Method for K-nearest Neighbor Graph in Vector Databases,A,,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+10.1145/3786643,2026,Efficient and Robust Out-Of-Distribution Vector Similarity Search with Cross-Distribution Monotonic Graph,A,,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0
+10.1007/s11227-017-2110-y,2017,GPU-based exhaustive algorithms processing kNN queries,A,,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.3390/info17060561,2026,PGformer: Fusing Kernelized Transformers and GCNs for Automated Proximity Graph Parameter Configuration,A,,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+10.14778/3828612.3828627,2026,Aker: Density-Aware Approximate Caching for Vector Search,A,,1,0,0,0,0,0,1,1,0,1,0,0,0,1,0,0,0
+10.1145/3786645,2026,Efficient Vector Index Merging in Vector Databases,A,,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0
+10.1145/3837111,2026,Exploiting Structural Properties for Efficient Constraint-Aware HNSW Hyperparameter Tuning,A,,1,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0
+10.1016/j.is.2020.101506,2020,Re-ranking via local embeddings: A use case with permutation-based indexing and the nSimplex projection,A,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,6
+10.21105/joss.09002,2025,ArrowSpace: introducing Spectral Indexing for vector search,A,,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+10.1109/jiot.2019.2914344,2019,FJLT-FLSH: More Efficient Fly Locality-Sensitive Hashing Algorithm via FJLT for WMSN IoT Search,A,,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+10.1142/s0218195920500077,2020,Metric Spaces with Expensive Distances,A,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+10.14778/3827998.3828146,2026,Advances of Query Processing in Vector Databases,A,,1,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0
+10.14778/3565816.3565819,2022,LIDER,A,,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+10.1016/j.fsidi.2025.301930,2025,An extensible and scalable system for hash lookup and approximate similarity search with similarity digest algorithms,A,,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+10.14778/3574245.3574269,2022,MQH,A,,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+10.51219/jaimld/prabu-arjunan/486,2024,Multi-Modal Vector Search Systems: Architectures for Complex Data Types,A,,1,1,0,0,0,0,1,0,1,0,0,0,1,0,0,0,0
+10.1145/3837117,2026,Metric Algebra: Embedding-Independence in Vector Databases,A,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0
+10.37547/tajmei/volume07issue07-13,2025,Fault-tolerant replication in vector search systems,A,,1,0,0,0,0,0,1,0,0,1,0,0,0,1,1,1,0
+10.5391/jkiis.2026.36.1.7,2026,A Layered Approximate Search Approach over Clustering for Scalable Vector Databases,A,,1,1,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0
+10.1145/3786630,2026,CANDOR-Bench: Benchmarking In-Memory Continuous ANNS under Dynamic Open-World Streams [Experiments & Analysis],A+C,candor,1,0,0,0,0,0,0,1,0,0,0,1,1,0,0,1,0
+10.1109/access.2025.3582825,2025,Optimizing Matrix-Vector Operations With CGLA for High-Performance Approximate k-NN Search,A,,1,0,1,0,0,0,1,0,0,0,0,0,0,1,0,1,0
+10.14778/3827998.3828008,2026,TEngineDB-V: An OLAP-Native Vector Search System for Large- k Workloads at Tencent,A,,1,0,1,1,0,0,1,0,0,1,0,1,0,1,0,0,9
+10.1007/s10489-022-03546-9,2022,Locality sensitive hashing with bit selection,A,,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0
+10.1145/3820381,2026,Fast Vector Search via Two-Step Binary Prefiltering and SIMD-Accelerated Rescoring,A,,1,0,0,1,1,0,0,0,0,1,1,0,0,1,0,0,6
+10.21105/joss.08033,2025,"WunDeeDB.jl: An easy to use, zero config, WAL, SQLite backend vector database",A,,1,1,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0
+10.14778/3725688.3725705,2025,Maximum Inner Product is Query-Scaled Nearest Neighbor,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+10.1109/access.2026.3734798,2026,HMRC: Heterogeneous Multi-Representative Centroids for Improved Vector Database Routing,A,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+10.14778/3836663.3836698,2026,"GPU-Accelerated ANNS: Quantized for Speed, Built for Change",A,,1,1,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0
+10.1145/3802019,2026,Balancing Global and Local: Representative Sampling for Large-Scale Vector Data,A,,1,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0
+10.1109/access.2022.3195488,2022,The Effect of Points Dispersion on the k-nn Search in Random Projection Forests,A,,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+10.35940/ijitee.h6483.069820,2020,Product Quantization using Regression,A,,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1109/ojcs.2025.3602355,2025,Gaussian Kernel-Based LSH for High-Dimensional Similarity Search,A,,1,0,0,0,1,0,0,0,0,0,0,0,1,1,0,1,0
+10.1007/s11432-025-4793-9,2026,MSG: a unified multi-space graph index for efficient high-dimensional multi-vector search,A,,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+10.14778/3749646.3749650,2025,Not Small Enough? SegPQ: A Learned Approach to Compress Product Quantization Codebooks,A,,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,9
+10.1145/3802051,2026,Enhancing Graph-based Approximate Maximum Inner Product Search via Norm-Adaptive Partitioning,A,,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+10.1145/3786706,2026,VecFlow-Chamfer: A GPU-based Data Management System for High-Performance Multi-Vector Search on Superchips,A,,1,0,1,0,0,0,1,0,1,1,0,0,0,1,0,0,6
+10.1145/3802060,2026,FAVOR: Efficient Filter-Agnostic Vector ANNS Based on Selectivity-Aware Exclusion Distances,A,,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+10.1145/3786652,2026,FlashANNS: GPU-Driven Asynchronous I/O Pipelining for Eliminating Storage-Compute Bottlenecks in Billion-Scale Similarity Search,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,9
+10.1080/1206212x.2024.2431229,2024,A uniformed adaptive early termination model through probabilistic feature to speed up quantization-based search,A,,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+10.1038/s41598-026-58877-1,2026,Adaptive optimization for hybrid vector-relational queries via cost-aware plan switching,A,,1,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0
+10.14778/3836663.3836678,2026,GAS: A Lightweight Framework for Filtered Search over Wide-Table Vectors,A,,1,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0
+10.70456/tbrn3643,2024,"PERFORMANCE ANALYSIS OF CHROMA, QDRANT, AND FAISS DATABASES",A,,1,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0
+10.1145/3802098,2026,PathSeer: Adaptive Neighbor Handling for Efficient Filtered ANN Search,A,,1,0,0,0,0,1,0,0,0,1,0,1,0,0,0,0,0
+10.1007/s11042-018-6987-0,2019,An efficient LSH indexing on discriminative short codes for high-dimensional nearest neighbors,A,,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0
+10.21655/ijsi.1673-7288.00369,2026,LSMDiskANN: Update-friendly Disk-resident Vector Index Framework,A,,1,1,0,0,0,0,0,1,0,0,0,1,0,1,0,0,0
+10.1007/s00521-020-05336-1,2020,Efficient locality-sensitive hashing over high-dimensional streaming data,A,,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0
+10.14778/3785297.3785304,2025,Elastic Index Selection for Label-Hybrid AKNN Search,A,,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+10.14778/3811243.3811246,2026,Balancing the Blend: An Experimental Analysis of Trade-Offs in Hybrid Search,A,,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0
+10.1109/bigdata52589.2021.9671881,2021,P-QALSH: Parallelizing Query Aware Locality-Sensitive Hashing for Big Data,A,,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0
+10.17485/ijst/2016/v9i24/96110,2016,Efficient Search for Data with Numerical and Categorical Attributes Based on Dual Locality-Sensitive Hashing,A,,1,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0
+10.14778/3827998.3828045,2026,"Nova: A Multi-Purpose Vector Engine for Low-Latency, Multi-Tenant, and Cross-Table Hybrid Retrieval",A,,1,0,0,0,0,0,1,0,0,1,0,0,1,1,0,1,0
+підхід з напівкерованим навчанням в інвертованому файловому ,2023,Підхід з напівкерованим навчанням в інвертованому файловому індексі для пошуку наближеного найближчого сусіда,A,,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+10.1142/s0218194026500130,2026,Search at Scale: Quantifying the Performance Trade-offs of ANNS on Milvus,A+C,turan,1,1,1,0,0,0,1,0,0,0,0,0,1,1,0,1,6
+10.15276/hait.8.2025.2,2025,Partitioning the data space before applying hashingusing clustering algorithms,A,,1,0,1,0,1,1,0,0,1,0,0,0,1,1,0,1,0
+10.1145/3802027,2026,CMANNS: GPU-Accelerated Graph Index Construction for ANNS via Compute–Memory Disaggregation,A,,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,1,0
+10.1016/j.hcc.2025.100373,2025,Design and optimization of an ANNS framework based on GIDS,A,,1,1,1,1,0,0,0,0,0,1,0,0,0,1,0,1,9
+10.1145/3768585,2025,JUNO++: Optimizing ANNS and Enabling Efficient Sparse Attention in LLM via Ray Tracing Core,A,,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1145/3769753,2025,Accelerating High-Dimensional ANN Search via Skipping Redundant Distance Computations,A,,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+10.1109/tifs.2025.3553067,2025,On the Vulnerability of Retrieval in High Intrinsic Dimensionality Neighborhood,A,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1109/globecom46510.2021.9685954,2021,Taking two Birds with one k-NN Cache,A,,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+10.3390/electronics14214331,2025,PhishGraph: A Disk-Aware Approximate Nearest Neighbor Index for Billion-Scale Semantic URL Search,B,,1,1,0,0,0,0,0,1,0,1,0,0,0,1,0,1,9
+10.1109/tbdata.2019.2921572,2019,Billion-Scale Similarity Search with GPUs,B+C,faiss,1,1,0,1,0,0,0,0,0,0,0,0,1,1,0,0,9
+10.1109/tip.2015.2505180,2015,Query-Adaptive Reciprocal Hash Tables for Nearest Neighbor Search,B,,1,0,1,1,1,0,0,0,0,0,0,1,0,0,0,1,0
+10.1109/tpami.2013.125,2013,Trinary-Projection Trees for Approximate Nearest Neighbor Search,B,,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0
+10.1016/j.cogsys.2024.101216,2024,"Vector database management systems: Fundamental concepts, use-cases, and current challenges",B,,1,0,0,0,0,0,1,0,0,0,0,0,1,0,1,0,0
+10.1145/3654990,2024,Vexless: A Serverless Vector Data Management System Using Cloud Functions,B,,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+10.1109/tcyb.2015.2474742,2015,Structure Sensitive Hashing With Adaptive Product Quantization,B,,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,1,0
+10.1016/j.is.2013.10.006,2013,Approximate nearest neighbor algorithm based on navigable small world graphs,B,,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1007/s00530-015-0470-9,2015,Optimized residual vector quantization for efficient approximate nearest neighbor search,B,,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1016/j.neucom.2014.07.073,2014,Dimensionality reduction for documents with nearest neighbor queries,B,,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+10.1016/j.acha.2012.07.003,2012,A randomized approximate nearest neighbors algorithm,B,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10.1145/3805712.3809894,2026,Semantic Recall for Vector Search,C,semanticrecall,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+10.48550/arxiv.2105.09613,2021,FreshDiskANN: A Fast and Accurate Graph-Based ANN Index for Streaming Similarity Search,C,freshdiskann,1,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,9
+10.1145/3600006.3613166,2023,SPFresh: Incremental In-Place Update for Billion-Scale Vector Search,C,spfresh,1,0,1,0,0,0,0,1,0,0,0,0,0,1,0,0,9
+10.52202/085713-2303,2025,Results of the Big ANN: NeurIPS’23 competition,C,bigann23,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,1,0
+10.48550/arxiv.2611.07579,2026,Per-Query Recall Guarantees for Approximate Nearest Neighbor Search in Dynamic Vector Databases,C,pqr,1,1,1,0,0,0,1,1,1,0,0,1,0,0,0,0,8
+10.48550/arxiv.2606.04522,2026,ANN Search: Recall What Matters,C,dimitropoulos,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0
+10.1145/3664190.3672512,2024,"The Impacts of Data, Ordering, and Intrinsic Dimensionality on Recall in Hierarchical Navigable Small Worlds",C,elliott,1,1,0,0,0,0,0,0,1,0,0,0,1,0,1,1,0
+10.1109/icde60146.2024.00361,2024,MUST: An Effective and Scalable Framework for Multimodal Search of Target Modality,C,must,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,6
+10.1109/icde60146.2024.00332,2024,VDTuner: Automated Performance Tuning for Vector Data Management Systems,C,vdtuner,1,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0
+pgtuner: an efficient framework for automatic and transferab,2025,PGTuner: An Efficient Framework for Automatic and Transferable Configuration Tuning of Proximity Graphs,C,pgtuner,1,1,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0
+10.48550/arxiv.2602.11573,2026,Fast Tuning the Index Construction Parameters of Proximity Graphs in Vector Databases,C,fastpgt,1,1,0,0,0,0,1,0,0,0,0,1,0,1,0,0,0
+10.48550/arxiv.2606.05489,2026,LLM-Guided ANN Index Optimization for Human-Object Interaction Retrieval,C,esmat,1,0,1,0,0,1,1,0,1,0,0,1,1,0,0,1,0
+10.1145/3448016.3457550,2021,Milvus: A Purpose-Built Vector Data Management System,C,milvus,1,0,0,0,0,0,1,1,0,1,0,0,1,1,0,0,0
+10.48550/arxiv.2506.03437,2025,Quake: Adaptive Indexing for Vector Search,C,quake,1,1,1,0,0,0,0,1,0,0,0,1,0,1,0,0,0
+10.48550/arxiv.2411.00970,2024,Incremental IVF Index Maintenance for Streaming Vector Search,C,adaivf,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0

@@ -1,0 +1,41 @@
+chave,titulo,inclusao_correta,atualização,multimodal,motor,relevância,ajuste
+10.1109/tpami.2025.3610211,Efficient Nearest Neighbor Search Using Dynamic Programming,0,0,0,0,0,0
+10.1016/j.mex.2026.104151,Implementation and experimental evaluation of mint for workload-aware approximate nearest neighbor index tuning in multi-vector databases,1,0,1,1,0,1
+10.1109/icde60146.2024.00332,VDTuner: Automated Performance Tuning for Vector Data Management Systems,1,0,0,1,0,1
+10.1609/aaai.v32i1.11752,Product Quantized Translation for Fast Nearest Neighbor Search,1,0,0,0,0,0
+10.14778/3725688.3725692,VStream: A Distributed Streaming Vector Search System,1,1,0,1,0,0
+10.14778/3785297.3785304,Elastic Index Selection for Label-Hybrid AKNN Search,1,0,0,0,0,0
+10.1109/tkde.2023.3329145,An Index for Set Intersection With Post-Filtering,0,0,0,0,0,0
+10.14778/3836663.3836716,CGIF: Combining Proximity Graphs and Inverted Files for Efficient Filtered Vector Search over Arbitrary Predicates,1,0,0,0,0,0
+10.1145/3802120,Through the Lens of Hubness: A Revisit on Graph-Based Approximate Nearest Neighbor Search: [Experiments & Analysis],1,0,0,0,0,0
+10.1609/aaai.v30i1.10098,Affinity Preserving Quantization for Hashing: A Vector Quantization Approach to Learning Compact Binary Codes,1,0,0,0,0,0
+10.1145/3767716,"Proximity Graphs for Similarity Search: Fast Construction, Lower Bounds, and Euclidean Separation",0,0,0,0,0,0
+10.1142/s0218001420590077,A Meta-Algorithm for Improving Top-N Prediction Efficiency of Matrix Factorization Models in Collaborative Filtering,0,0,0,0,0,0
+10.14778/3828612.3828642,HEXA: A Disjoint-Subgraph-Based Indexing Framework for Approximate Nearest Neighbor Search at Billion Scale,1,0,0,0,0,0
+10.1109/access.2022.3195488,The Effect of Points Dispersion on the k-nn Search in Random Projection Forests,1,0,0,0,0,0
+10.1002/cpe.6355,Toward more efficient locality‐sensitive hashing via constructing novel hash function cluster,1,0,0,0,0,0
+10.1142/s0218195920500077,Metric Spaces with Expensive Distances,1,0,0,0,0,0
+10.21105/joss.09002,ArrowSpace: introducing Spectral Indexing for vector search,1,0,0,0,0,0
+10.14778/3503585.3503594,LANNS,1,0,0,1,0,0
+10.3390/app151810139,Parallel Approaches for SNN-Based Nearest Neighbor Search in High-Dimensional Embedding Spaces: Application to Face Recognition,1,0,0,0,0,0
+10.1109/jiot.2019.2914344,FJLT-FLSH: More Efficient Fly Locality-Sensitive Hashing Algorithm via FJLT for WMSN IoT Search,1,0,0,0,0,0
+10.14778/3801059.3801064,I/O Optimizations for Graph-Based Disk-Resident Approximate Nearest Neighbor Search: A Design Space Exploration,1,0,0,0,0,0
+10.1109/tip.2023.3261755,Revisiting Multi-Codebook Quantization,1,0,0,0,0,0
+10.1609/aaai.v26i1.8208,Double-Bit Quantization for Hashing,1,0,0,0,0,0
+10.1109/tpami.2018.2889473,Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs,1,0,0,0,0,0
+10.14778/3836663.3836675,QBAT: Model-Based Query Budget Autotuner for Clustering-Based Approximate Nearest Neighbor Search,1,0,0,0,0,1
+10.14778/3665844.3665854,DET-LSH: A Locality-Sensitive Hashing Scheme with Dynamic Encoding Tree for Approximate Nearest Neighbor Search,1,0,0,0,0,0
+10.1109/tmm.2018.2872898,Double-Bit Quantization and Index Hashing for Nearest Neighbor Search,1,0,0,0,0,0
+10.3724/sp.j.1089.2022.18931,Codewords-Expanded Enhanced Residual Vector Quantization for Approximate Nearest Neighbor Search,1,0,0,0,0,0
+10.1109/access.2025.3582825,Optimizing Matrix-Vector Operations With CGLA for High-Performance Approximate k-NN Search,1,0,0,0,0,0
+10.1145/3725401,Efficient Dynamic Indexing for Range Filtered Approximate Nearest Neighbor Search,1,1,0,0,0,0
+10.1109/tcyb.2018.2882908,Adversarial Examples for Hamming Space Search,0,0,0,0,0,0
+10.14778/3303753.3303754,Fast approximate nearest neighbor search with the navigating spreading-out graph,1,0,0,0,0,0
+10.1145/3786630,CANDOR-Bench: Benchmarking In-Memory Continuous ANNS under Dynamic Open-World Streams [Experiments & Analysis],1,1,1,0,0,0
+10.1145/3749189,VecFlow: A High-Performance Vector Data Management System for Filtered-Search on GPUs,1,0,0,1,0,0
+10.3390/electronics14214331,PhishGraph: A Disk-Aware Approximate Nearest Neighbor Index for Billion-Scale Semantic URL Search,1,1,0,0,0,0
+10.1109/tcsvt.2018.2869921,Improved Search in Hamming Space Using Deep Multi-Index Hashing,1,0,0,0,0,0
+10.1145/3769825,Scalable Graph Indexing using GPUs for Approximate Nearest Neighbor Search,1,0,0,0,0,0
+10.1145/3725333,PDX: A Data Layout for Vector Similarity Search,1,0,0,0,0,0
+10.14778/3746405.3746427,HAKES : Scalable Vector Database for Embedding Search Service,1,1,0,1,0,1
+10.14778/3772181.3772184,ConANN: Conformal Approximate Nearest Neighbor Search,1,0,0,0,0,1

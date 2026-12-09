@@ -1,0 +1,12 @@
+{
+ "A": 879,
+ "B": 95,
+ "C": 35,
+ "C_nao_encontradas": [],
+ "C_manuais": [
+  "pgtuner"
+ ],
+ "total_bruto": 1009,
+ "unicos": 931,
+ "duplicatas": 78
+}

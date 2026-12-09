@@ -1,0 +1,19 @@
+chave,ano,titulo,trecho_com_termo_de_atualizacao,mede_relevancia_alem_do_vizinho_exato
+10.1109/tpami.2018.2889473,2018,Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs,iques). Hierarchical NSW incrementally builds a multi-layer s,0
+10.14778/3594512.3594527,2023,Towards Efficient Index Construction and Approximate Nearest Neighbor Search in High-Dimensional Spaces,"tion, they fail short in incrementally maintaining APGs as th",0
+10.1145/3725325,2025,MIRAGE-ANNS: Mixed Approach Graph-based Indexing for Approximate Nearest Neighbor Search,"nce and do not allow for incremental inserts, requiring a ful",0
+10.1109/mdm55031.2022.00045,2022,Optimizing Graph-based Approximate Nearest Neighbor Search: Stronger and Smarter,"ncement strategy. In the graph construction process, we increase the in-degree of the point to be inserted to enhance the graph c",0
+10.1145/3725333,2025,PDX: A Data Layout for Vector Similarity Search,making it attractive for vector databases with frequent updates.,0
+10.2478/popets-2021-0084,2021,"Privacy-Preserving Approximate k-Nearest-Neighbors Search that Hides Access, Query and Volume Patterns",ient sends the encrypted data to an untrusted server and later can perform secure approximate kNN search and updates. We design a security ,0
+10.1145/3805634,2026,d-HNSW: A High-performance Vector Search Engine on Disaggregated Memory,"ayout induced by dynamic insertions, 3) redundant data transfers in batch workl",0
+10.1145/3725349,2025,RWalks: Random Walks as Attribute Diffusers for Filtered Vector Search,"nd dimensionality of the data, the number and variety of filters, and the difference in distribution and/or update frequency between vecto",0
+10.1109/tkde.2023.3295831,2023,DB-LSH 2.0: Locality-Sensitive Hashing With Query-Based Dynamic Bucketing, window queries. A novel incremental search strategy called D,0
+10.14778/3750601.3750635,2025,"Cost-Effective, Low Latency Vector Search with Azure Cosmos DB","ms query latency over an index spanning 10 million vectors, has stable recall over updates, and offers approximat",0
+10.1109/access.2026.3689333,2026,TTVI: A Two-Tier Vector Index for Low-WAL Approximate Nearest Neighbor Search in Databases,ke HNSW and IVFFlat in pgvector produce high write-ahead log (WAL) volume because every insert touches many index pages,0
+10.1109/tmm.2021.3073811,2021,Approximate k-NN Graph Construction: A Generic Online Approach,"ighbor search. Since the graph is built online, the dynamic update on the graph, which is ",0
+10.3389/fcomp.2026.1819991,2026,A unified benchmarking framework for vector databases in scalable embedding-based image retrieval systems,"ity tests up to 5 × 10 4 vectors. Our experiments reveal distinct performance trade-offs: FAISS inserts 10,000 vectors in 15 ms",0
+10.21655/ijsi.1673-7288.00372,2026,Efficient Updating Method for K-nearest Neighbor Graph in Vector Databases,Efficient Updating Method for K-nearest Neighbor Graph in Vector Databases ,0
+10.70456/tbrn3643,2024,"PERFORMANCE ANALYSIS OF CHROMA, QDRANT, AND FAISS DATABASES","o store high-dimensional vectors and perform similarity calculations on these vectors. In this study, the insertion and query performance",0
+10.1109/tip.2015.2505180,2015,Query-Adaptive Reciprocal Hash Tables for Nearest Neighbor Search, where the hash function graph is updated with high weights emph,0
+10.52202/085713-2303,2025,Results of the Big ANN: NeurIPS’23 competition,"ibution data, sparse and streaming variants of ANNS. Partic",0
+10.1145/3664190.3672512,2024,"The Impacts of Data, Ordering, and Intrinsic Dimensionality on Recall in Hierarchical Navigable Small Worlds","search, is linked to the vector space's intrinsic dimensionality and significantly influenced by the data insertion sequence. Our methodo",0

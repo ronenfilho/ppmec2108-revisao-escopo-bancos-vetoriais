@@ -1,0 +1,321 @@
+chave,decisao,motivo,titulo
+approximate nearest neighbor negative contrastive learning f,excluir,X2 representação,Approximate Nearest Neighbor Negative Contrastive Learning for Dense Text Retrieval
+10.1609/aaai.v30i1.10455,excluir,X2 representação,Deep Quantization Network for Efficient Image Retrieval
+10.1109/tip.2017.2729896,incluir,I índice/motor,Distributed Adaptive Binary Quantization for Fast Nearest Neighbor Search
+10.1109/tip.2018.2890144,excluir,X2 representação,Collective Reconstructive Embeddings for Cross-Modal Hashing
+10.1109/tmm.2019.2929957,excluir,X2 representação,Improved Deep Hashing With Soft Pairwise Similarity for Multi-Label Image Retrieval
+10.1109/tkde.2017.2776268,excluir,X3 fora do tema,Reverse $k$ Nearest Neighbor Search over Trajectories
+10.1109/tip.2017.2695895,incluir,I índice/motor,Hash Bit Selection for Nearest Neighbor Search
+10.1016/j.knosys.2023.110907,excluir,X1 aplicação,Medical image retrieval via nearest neighbor search on pre-trained image features
+10.1109/tip.2022.3171081,excluir,X2 representação,Multi-Manifold Deep Discriminative Cross-Modal Hashing for Medical Image Retrieval
+10.1007/s11042-016-4020-z,excluir,X1 aplicação,Sketch-based manga retrieval using manga109 dataset
+10.36548/jiip.2021.1.002,excluir,X3 fora do tema,Analysis of Adaptive Image Retrieval by Transition Kalman Filter Approach based on Intensity Parameter
+10.1109/tcsvt.2023.3273400,excluir,X2 representação,Deep Learning to Hash With Application to Cross-View Nearest Neighbor Search
+10.1609/aaai.v30i1.10235,excluir,X2 representação,Deep Hashing Network for Efficient Similarity Retrieval
+10.1016/j.jvcir.2019.03.024,excluir,X2 representação,Similarity-preserving hashing based on deep neural networks for large-scale image retrieval
+10.1609/aaai.v31i1.11204,incluir,I índice/motor,Boosting Complementary Hash Tables for Fast Nearest Neighbor Search
+10.1109/tmm.2019.2922130,excluir,X2 representação,Loopy Residual Hashing: Filling the Quantization Gap for Image Retrieval
+10.1109/tpami.2019.2902391,incluir,I índice/motor,Online Nearest Neighbor Search Using Hamming Weight Trees
+10.1007/s10462-020-09820-x,excluir,X2 representação,Deep hashing for multi-label image retrieval: a survey
+10.1609/aaai.v26i1.8208,incluir,I índice/motor,Double-Bit Quantization for Hashing
+10.1109/tmm.2019.2920601,excluir,X2 representação,Deep Progressive Hashing for Image Retrieval
+10.1109/tip.2021.3137653,excluir,X2 representação,Deep Listwise Triplet Hashing for Fine-Grained Image Retrieval
+10.1109/jiot.2021.3132017,excluir,X3 fora do tema,"Dynamic Time Warping Under Product Quantization, With Applications to Time-Series Data Similarity Search"
+10.1109/tsc.2020.2968309,excluir,X3 fora do tema,Reverse Nearest Neighbor Search in Semantic Trajectories for Location-Based Services
+10.1109/lsp.2019.2907777,incluir,I índice/motor,General Distributed Hash Learning on Image Descriptors for $k$-Nearest Neighbor Search
+10.1109/tmm.2020.3033118,excluir,X2 representação,Learning to Hash With Dimension Analysis Based Quantizer for Image Retrieval
+10.2478/popets-2021-0084,incluir,I índice/motor,"Privacy-Preserving Approximate k-Nearest-Neighbors Search that Hides Access, Query and Volume Patterns"
+10.1109/tcsvt.2021.3051358,excluir,X2 representação,Hash Learning With Variable Quantization for Large-Scale Retrieval
+10.1109/tip.2018.2839522,excluir,X2 representação,Object-Location-Aware Hashing for Multi-Label Image Retrieval via Automatic Mask Learning
+10.1109/access.2018.2879337,excluir,X3 fora do tema,Two-Pass K Nearest Neighbor Search for Feature Tracking
+10.1007/s10851-016-0680-6,excluir,X3 fora do tema,A Feasibility Study for a Persistent Homology-Based k-Nearest Neighbor Search Algorithm in Melanoma Detection
+10.1016/j.ins.2020.08.054,incluir,I índice/motor,Random projection-based auxiliary information can improve tree-based nearest neighbor search
+10.1007/s11280-016-0399-8,excluir,X3 fora do tema,Monochromatic and bichromatic ranked reverse boolean spatial keyword nearest neighbors search
+10.1587/transinf.2018edp7096,excluir,X1 aplicação,Speeding up Extreme Multi-Label Classifier by Approximate Nearest Neighbor Search
+10.3390/electronics14224505,excluir,X1 aplicação,Mining Patient Cohort Discovery: A Synergy of Medical Embeddings and Approximate Nearest Neighbor Search
+10.35940/ijrte.c4089.098319,excluir,X1 aplicação,Improving Speed and Accuracy of Image Retrieval using Elastic Search and Features Nearest Neighbor Search
+10.1016/j.comcom.2018.06.001,excluir,X1 aplicação,Privacy-preserving image retrieval for mobile devices with deep features on the cloud
+10.1109/tnnls.2020.3043298,excluir,X2 representação,Transductive Zero-Shot Hashing for Multilabel Image Retrieval
+10.1016/j.future.2018.04.094,excluir,X1 aplicação,Distributed nearest neighbor classification for large-scale multi-label data on spark
+10.1109/lgrs.2018.2870686,excluir,X2 representação,An Unsupervised Multicode Hashing Method for Accurate and Scalable Remote Sensing Image Retrieval
+10.1109/tmm.2019.2912714,excluir,X2 representação,Supervised Robust Discrete Multimodal Hashing for Cross-Media Retrieval
+10.1016/j.sysarc.2021.102043,excluir,X1 aplicação,Secure content based image retrieval for mobile users with deep neural networks in the cloud
+10.1016/j.neucom.2023.03.057,excluir,X1 aplicação,Efficient text-image semantic search: A multi-modal vision-language approach for fashion retrieval
+10.1080/01431161.2024.2302353,excluir,X3 fora do tema,Matchable image retrieval for large-scale UAV images: an evaluation of SfM-based reconstruction
+10.1109/tip.2017.2776745,excluir,X2 representação,Semantic Neighbor Graph Hashing for Multimodal Retrieval
+10.1007/s00371-018-1470-5,excluir,X3 fora do tema,Objectness-based smoothing stochastic sampling and coherence approximate nearest neighbor for visual tracking
+10.1007/s00453-022-01080-1,excluir,X3 fora do tema,"Approximate Nearest Neighbor for Curves: Simple, Efficient, and Deterministic"
+10.1109/cvpr52688.2022.00923,excluir,X2 representação,One Loss for Quantization: Deep Hashing with Discrete Wasserstein Distributional Matching
+10.1609/aaai.v32i1.11814,excluir,X2 representação,Asymmetric Deep Supervised Hashing
+10.1155/2021/2050489,excluir,X3 fora do tema,Tree Index Nearest Neighbor Search of Moving Objects along a Road Network
+10.1186/s13321-018-0321-8,excluir,X1 aplicação,A probabilistic molecular fingerprint for big data settings
+10.3390/s18093078,excluir,X3 fora do tema,Development and Experimental Evaluation of a 3D Vision System for Grinding Robot
+10.1049/iet-ipr.2019.0271,excluir,X1 aplicação,Soft biometrics‐based face image retrieval using improved grey wolf optimisation
+10.3390/rs13244965,excluir,X2 representação,A Semantic-Preserving Deep Hashing Model for Multi-Label Remote Sensing Image Retrieval
+10.1049/ipr2.70242,excluir,X1 aplicação,Localization With Approximate Nearest Neighbour Search
+10.56038/oprd.v5i1.516,excluir,X1 aplicação,Enhancing Retrieval-Augmented Generation Accuracy with Dynamic Chunking and Optimized Vector Search
+10.1111/coin.70096,excluir,X1 aplicação,AutoMathKG: The Automated Mathematical Knowledge Graph Based on LLM and Vector Database
+10.1016/j.micpro.2024.105089,incluir,I índice/motor,Optimized k-Nearest neighbors search implementation on resource-constrained FPGA platforms
+10.1109/tpami.2016.2616391,excluir,X3 fora do tema,PatchMatch Filter: Edge-Aware Filtering Meets Randomized Search for Visual Correspondence
+10.3390/s21123994,excluir,X1 aplicação,Privacy-Enhancing k-Nearest Neighbors Search over Mobile Social Networks
+10.1038/s41598-024-79110-x,excluir,X1 aplicação,A fine-tuning enhanced RAG system with quantized influence measure as AI judge
+10.32628/cseit25112702,excluir,X1 aplicação,Hybrid Retrieval-Augmented Generation (RAG) Systems with Embedding Vector Databases
+10.1109/tnnls.2019.2935118,excluir,X2 representação,Siamese Dilated Inception Hashing With Intra-Group Correlation Enhancement for Image Retrieval
+10.14569/ijacsa.2024.0150985,excluir,X1 aplicação,Content-Based Image Retrieval Using Transfer Learning and Vector Database
+10.1016/j.eswa.2024.125592,excluir,X2 representação,Self-supervised incomplete cross-modal hashing retrieval
+10.3233/ica-170546,excluir,X3 fora do tema,Hybrid firefly-Linde-Buzo-Gray algorithm for Channel-Optimized Vector Quantization codebook design
+10.1016/j.asoc.2020.106928,excluir,X3 fora do tema,Component-based 2-/3-dimensional nearest neighbor search based on Elias method to GPU parallel 2D/3D Euclidean Minimum Spanning Tree Problem
+10.1007/s10586-024-04731-w,excluir,X1 aplicação,An efficient content based image retrieval framework using separable CNNs
+10.1016/j.jvcir.2018.12.025,excluir,X2 representação,Graph-based supervised discrete image hashing
+greedy hash: towards fast optimization for accurate hash cod,excluir,X2 representação,Greedy Hash: Towards Fast Optimization for Accurate Hash Coding in CNN
+10.1109/tip.2017.2749147,excluir,X2 representação,Hashing with Angular Reconstructive Embeddings
+10.1109/jbhi.2024.3352013,excluir,X3 fora do tema,"A Novel Collaborative SRU Network With Dynamic Behaviour Aggregation, Reduced Communication Overhead and Explainable Features"
+10.1109/icirca.2018.8597383,excluir,X3 fora do tema,An Efficient Nearest Neighbor Search Method for Spatial Keyword Query Processing
+10.1109/tkde.2017.2654445,excluir,X3 fora do tema,Learning on Big Graph: Label Inference and Regularization with Anchor Hierarchy
+10.1109/tkde.2021.3049250,excluir,X1 aplicação,Challenges in KNN Classification
+10.1109/tmm.2017.2699863,excluir,X2 representação,Asymmetric Binary Coding for Image Search
+10.1109/tip.2018.2818008,excluir,X2 representação,Minimizing Reconstruction Bias Hashing via Joint Projection Learning and Quantization
+10.22214/ijraset.2024.59852,excluir,X1 aplicação,From Text to Recommendations: How Vector Databases are Revolutionizing Personalized Content Delivery
+10.1109/access.2020.3023592,excluir,X2 representação,IPDH: An Improved Pairwise-Based Deep Hashing Method for Large-Scale Image Retrieval
+10.3934/era.2023215,excluir,X2 representação,Deep quantization network with visual-semantic alignment for zero-shot image retrieval
+10.1007/s10618-021-00782-4,excluir,X3 fora do tema,Early abandoning and pruning for elastic distances including dynamic time warping
+10.1109/access.2019.2962084,excluir,X2 representação,Attention-Aware Joint Location Constraint Hashing for Multi-Label Image Retrieval
+10.3390/rs13234786,excluir,X2 representação,Deep Learning Triplet Ordinal Relation Preserving Binary Code for Remote Sensing Image Retrieval Task
+10.24425/bpasts.2024.148942,excluir,X1 aplicação,An improved facial image retrieval using hybrid cheetah optimization algorithm
+10.1145/3038917,excluir,X3 fora do tema,A Temporal Order Modeling Approach to Human Action Recognition from Multimodal Sensor Data
+10.1145/3488560.3498443,excluir,X2 representação,Learning Discrete Representations via Constrained Clustering for Effective and Efficient Dense Retrieval
+10.1162/tacl_a_00452,excluir,X1 aplicação,Samanantar : The Largest Publicly Available Parallel Corpora Collection for 11 Indic Languages
+10.1063/1.4992855,excluir,X1 aplicação,Research on image retrieval algorithm based on LBP and LSH
+10.1007/s00454-020-00229-5,excluir,X3 fora do tema,Dynamic Geometric Data Structures via Shallow Cuttings
+10.1109/jiot.2025.3572212,excluir,X1 aplicação,HCSSIR: Hash Code Selection-Based Secure Image Retrieval in a Blockchain Environment
+10.1145/3709712,incluir,I índice/motor,Parallel kd-tree with Batch Updates
+robust iterative quantization for efficient l p -norm simila,incluir,I índice/motor,Robust iterative quantization for efficient l p -norm similarity search
+10.3390/a13010018,excluir,X2 representação,Top Position Sensitive Ordinal Relation Preserving Bitwise Weight for Image Retrieval
+10.1109/tnnls.2019.2929068,excluir,X2 representação,Two-Stream Deep Hashing With Class-Specific Centers for Supervised Image Search
+10.1145/3328995,excluir,X2 representação,Deep Scalable Supervised Quantization by Self-Organizing Map
+10.23940/ijpe.17.05.p10.657669,excluir,X2 representação,Image Retrieval Method based on Multi-View Generating and Ensemble Learning
+10.1109/ice.2017.8279944,excluir,X2 representação,Incorporation of semantic segmentation information in deep hashing techniques for image retrieval
+10.22266/ijies2021.1031.52,excluir,X1 aplicação,Minimum Search-time Algorithm for Image Retrieval in Cloud Computing
+10.1109/tcsvt.2020.3040863,excluir,X2 representação,Reinforced Short-Length Hashing
+10.1109/access.2020.3003072,excluir,X2 representação,Semi-Paired Asymmetric Deep Cross-Modal Hashing Learning
+10.1088/1757-899x/231/1/012002,excluir,X3 fora do tema,Image retrieval method based on metric learning for convolutional neural network
+10.1016/j.comnet.2026.112016,excluir,X1 aplicação,Real-time network security: Integrating ANN and dynamic graph-based clustering
+10.3390/s16111963,excluir,X3 fora do tema,Accelerating Families of Fuzzy K-Means Algorithms for Vector Quantization Codebook Design
+10.1109/tfuzz.2019.2949769,excluir,X1 aplicação,Scalable Approximate FRNN-OWA Classification
+10.1016/j.patrec.2017.11.018,incluir,I índice/motor,Multi-bit quantization based on neighboring structure preservation
+10.1142/s0218194025500147,excluir,X1 aplicação,Approximate Query for Industrial Fault Knowledge Graph Based on Vector Index
+10.1007/s13735-025-00380-w,excluir,X2 representação,Deep supervised hashing with multiscale object-driven knowledge distillation for image retrieval
+10.1002/spe.3355,excluir,X3 fora do tema,"Nearest‐neighbor, BERT‐based, scalable clone detection: A practical approach for large‐scale industrial code bases"
+10.20517/jsss.2024.21,excluir,X1 aplicação,VulnScan GPT: a new framework for smart contract vulnerability detection combining vector database and GPT model
+10.1109/tip.2017.2751150,excluir,X2 representação,A General Framework for Linear Distance Preserving Hashing
+10.1109/jbhi.2018.2827703,excluir,X2 representação,Deep Convolutional Hashing for Low-Dimensional Binary Embedding of Histopathological Images
+10.1145/3524021,excluir,X2 representação,Deep Uncoupled Discrete Hashing via Similarity Matrix Decomposition
+10.1016/j.future.2019.09.038,excluir,X1 aplicação,A multi-stage anomaly detection scheme for augmenting the security in IoT-enabled applications
+10.3390/sym8100104,excluir,X3 fora do tema,A Search Complexity Improvement of Vector Quantization to Immittance Spectral Frequency Coefficients in AMR-WB Speech Codec
+10.1016/j.patcog.2017.03.020,excluir,X2 representação,Adaptive hash retrieval with kernel based similarity
+10.1002/tee.22779,excluir,X3 fora do tema,Iterative triangular inequality elimination algorithm for codebook search of vector quantization
+10.1134/s0361768816060098,excluir,X3 fora do tema,Methods of spatial indexing of dynamic scenes based on regular octrees
+10.1155/2021/2834873,excluir,X2 representação,Multifeatured Image Retrieval Techniques Based on Partial Differential Equations for Online Shopping
+10.1007/s11042-017-5582-0,excluir,X3 fora do tema,"Fast unsupervised feature selection with anchor graph and ℓ2,1-norm regularization"
+10.1109/tmm.2016.2557071,excluir,X3 fora do tema,Multiple Stage Residual Model for Image Classification and Vector Compression
+10.14569/ijacsa.2024.0150601,excluir,X1 aplicação,Integrating Advanced Language Models and Vector Database for Enhanced AI Query Retrieval in Web Development
+10.3390/electronics15050943,excluir,X1 aplicação,PP-EDUVec: Privacy-Preserving Intelligent Management Algorithms for Educational-Corpus Vector Databases Under Retrieval-Augmented Learning
+10.1016/j.patcog.2019.107040,incluir,I índice/motor,Learning binary code for fast nearest subspace search
+10.1016/j.patcog.2023.110239,excluir,X2 representação,Multi-label contrastive hashing
+10.1109/tmm.2021.3073811,incluir,I índice/motor,Approximate k-NN Graph Construction: A Generic Online Approach
+10.1021/acs.jcim.7b00020,excluir,X1 aplicação,Fragment Database FDB-17
+10.3233/jifs-169919,excluir,X3 fora do tema,A hybrid approach to generate visually seamless aerial mosaicks from unmanned aerial vehicles
+10.1134/s105466182570141x,incluir,I índice/motor,Hybrid Block Balanced Searches for Nearest Neighbors
+10.18494/sam.2019.1998,excluir,X3 fora do tema,High-efficiency Vector Quantization Codebook Search Algorithms for Extended Adaptive Multi-ratewideband Audio Coder
+10.1016/j.cma.2021.113855,excluir,X3 fora do tema,Efficient data structures for model-free data-driven computational mechanics
+10.1080/14639947.2025.2564003,excluir,X3 fora do tema,Dharma Setu: Bridging Ancient Buddhist Wisdom and Modern AI Through Multimodal Integration
+10.1109/lra.2020.3017472,excluir,X3 fora do tema,Asymptotically-Optimal Topological Nearest-Neighbor Filtering
+10.1109/tmm.2017.2775220,excluir,X2 representação,Regularized Semi-non-negative Matrix Factorization for Hashing
+10.1016/j.jpdc.2020.10.001,incluir,I índice/motor,Online multimedia retrieval on CPU–GPU platforms with adaptive work partition
+10.1109/lra.2019.2897370,excluir,X3 fora do tema,Cloth Manipulation Using Random-Forest-Based Imitation Learning
+10.1145/2990504,incluir,I índice/motor,Approximate Asymmetric Search for Binary Embedding Codes
+10.1137/19m1246493,excluir,X3 fora do tema,On Locality-Sensitive Orderings and Their Applications
+10.14778/3554821.3554843,excluir,X3 fora do tema,Manu
+10.1109/tcyb.2019.2894020,excluir,X2 representação,Equivalent Continuous Formulation of General Hashing Problem
+10.1016/j.cad.2017.01.002,excluir,X3 fora do tema,Coherent spherical range-search for dynamic points on GPUs
+10.1109/tcsvt.2018.2869921,incluir,I índice/motor,Improved Search in Hamming Space Using Deep Multi-Index Hashing
+10.1007/s41060-017-0064-z,excluir,X1 aplicação,Efficient identification of Tanimoto nearest neighbors
+10.14445/22312803/ijctt-v36p118,incluir,I índice/motor,A Survey: Over Various Hashing Techniques Which Provide Nearest Neighbor Search in Large Scale Data
+10.1145/3510003.3510124,excluir,X3 fora do tema,Type4Py
+10.1007/s11042-015-3217-x,incluir,I índice/motor,Accelerated Manhattan hashing via bit-remapping with location information
+10.1186/s13321-019-0398-8,excluir,X1 aplicação,The chemfp project
+10.14778/3554821.3554865,incluir,I índice/motor,Satellite image search in AgoraEO
+10.1007/s11227-026-08576-5,excluir,X1 aplicação,High-performance forensic-scale memory-string retrieval via hybrid semantic and lexical search
+10.1145/3511808.3557231,excluir,X2 representação,Adaptive Re-Ranking with a Corpus Graph
+10.1016/j.neucom.2016.05.095,incluir,I índice/motor,Efficient indexing of binary LSH for high dimensional nearest neighbor
+10.1016/j.patrec.2018.04.027,incluir,I índice/motor,Optimized projection for hashing
+10.17148/iarjset.2025.12640,excluir,X1 aplicação,HARNESSING THE POWER OF VECTOR DATABASES: A NEW PARADIGM FOR VISUAL SEARCH SOLUTIONS
+10.1007/s10489-022-03479-3,excluir,X3 fora do tema,BDLA: Bi-directional local alignment for few-shot learning
+10.1007/s00778-018-0513-x,excluir,X3 fora do tema,Generating data series query workloads
+10.1109/access.2021.3051190,excluir,X2 representação,Optimizing Non-Differentiable Metrics for Hashing
+10.1109/tsipn.2020.2975356,excluir,X2 representação,Distributed Discrete Hashing by Equivalent Continuous Formulation
+10.1016/j.future.2026.108555,excluir,X3 fora do tema,Advancing RT core-accelerated fixed-radius nearest neighbor search
+10.1109/access.2026.3691783,excluir,X1 aplicação,Utilizing Dynamic Context and Static Analysis for Agent-Based Automated Program Repair
+10.1145/3511808.3557285,excluir,X2 representação,Dense Retrieval with Entity Views
+10.1007/s10115-018-1205-y,excluir,X2 representação,A comprehensive empirical comparison of hubness reduction in high-dimensional spaces
+10.1007/s41019-020-00147-9,excluir,X3 fora do tema,How Good Are Modern Spatial Libraries?
+10.1145/3485447.3511955,excluir,X2 representação,Efficient Neural Ranking using Forward Indexes
+10.3934/era.2023297,excluir,X2 representação,Feature adaptive multi-view hash for image search
+10.1111/cgf.70229,excluir,X3 fora do tema,RT‐HDIST: Ray‐Tracing Core‐based Hausdorff Distance Computation
+10.1038/s41598-023-33532-1,excluir,X3 fora do tema,An improved SIFT algorithm for registration between SAR and optical images
+10.1155/2021/6019523,excluir,X2 representação,Large-Scale Image Retrieval of Tourist Attractions Based on Multiple Linear Regression Equations
+10.1109/tmm.2019.2943778,excluir,X2 representação,Neighborhood Pyramid Preserving Hashing
+10.1016/j.ins.2026.123077,incluir,I índice/motor,LACK: Adaptive k-means clustering with learning-augmented policy for approximate K nearest neighbor search
+10.1109/jstars.2024.3472751,excluir,X3 fora do tema,MFSA-Net: Semantic Segmentation With Camera-LiDAR Cross-Attention Fusion Based on Fast Neighbor Feature Aggregation
+10.1088/1757-899x/1099/1/012072,excluir,X2 representação,Comparison of Pairwise Similarity Distance Methods for Effective Hashing
+10.1109/lra.2025.3561568,excluir,X3 fora do tema,II-NVM: Enhancing Map Accuracy and Consistency With Normal Vector-Assisted Mapping
+10.14778/3579075.3579084,incluir,I índice/motor,FARGO: Fast Maximum Inner Product Search via Global Multi-Probing
+10.1007/s10586-018-1922-8,excluir,X1 aplicação,Parallel image search application based on online hashing hierarchical ranking
+10.1109/tcad.2017.2695881,excluir,X3 fora do tema,A Genetic Algorithm-Based Heuristic Method for Test Set Generation in Reversible Circuits
+10.3390/sym9040054,excluir,X3 fora do tema,An Efficient VQ Codebook Search Algorithm Applied to AMR-WB Speech Coding
+10.1049/cds2/5773930,excluir,X3 fora do tema,An FFT Optimal Scaling Vector Search Scheme Based on Dynamic Programming
+10.1145/3490034,excluir,X3 fora do tema,Learning GUI Completions with User-defined Constraints
+10.1080/1206212x.2025.2537892,excluir,X1 aplicação,"Large-scale deep learning based face recognition utilizing vector database technologies: current trends, challenges, and solutions"
+10.1007/s10586-018-2314-9,excluir,X3 fora do tema,Distributed and scalable Sybil identification based on nearest neighbour approximation using big data analysis techniques
+10.1007/s11227-017-2110-y,incluir,I índice/motor,GPU-based exhaustive algorithms processing kNN queries
+10.47524/jictdar.v7i2.86,excluir,X1 aplicação,Semantic anomaly detection using vector databases
+10.1109/tmm.2021.3096155,excluir,X3 fora do tema,Robust Character Labeling in Movie Videos: Data Resources and Self-Supervised Feature Adaptation
+10.34133/icomputing.0131,excluir,X1 aplicação,Accelerating Streaming Subgraph Matching via Vector Databases
+10.1109/tmm.2016.2585023,excluir,X2 representação,Fast Covariant VLAD for Image Search
+10.1038/s41467-026-74296-2,excluir,X3 fora do tema,Adaptive kNN graph model
+10.1007/s11063-023-11251-y,excluir,X2 representação,Mixture of Experts Residual Learning for Hamming Hashing
+10.1145/3485447.3512073,excluir,X2 representação,Learning Probabilistic Box Embeddings for Effective and Efficient Ranking
+10.1109/tip.2017.2666039,excluir,X3 fora do tema,Semantic Highlight Retrieval and Term Prediction
+10.7717/peerj-cs.2915,excluir,X3 fora do tema,Automated guided vehicle (AGV) path optimization method based on improved rapidly-exploring random trees
+10.14778/3574245.3574269,incluir,I índice/motor,MQH
+10.1051/itmconf/20160705004,excluir,X3 fora do tema,An Aerial Video Stabilization Method Based on SURF Feature
+10.1609/aaai.v31i1.10882,excluir,X2 representação,Binary Embedding with Additive Homogeneous Kernels
+10.1016/j.ins.2025.122814,excluir,X1 aplicação,CCBIR: A concept-based system for geospatial image retrieval
+10.1142/s0218001417540118,excluir,X2 representação,Adaptive Hashing with Sparse Modification for Scalable Image Retrieval
+10.1016/j.asoc.2021.107508,excluir,X2 representação,Hidden multi-distance loss-based full-convolution hashing
+10.3390/info17010064,excluir,X1 aplicação,"PhishCluster: Real-Time, Density-Based Discovery of Malicious URL Campaigns from Semantic Embeddings"
+10.56975/ijnti.v4i4.232236,excluir,X1 aplicação,Hybrid Memory Architectures for Conversational AI: Integrating Vector Databases and Retrieval-Augmented Generation for Long-Term Context Management
+10.33545/26633582.2023.v5.i2a.182,excluir,X1 aplicação,AI-curated embeddings: A semantic approach to structuring and indexing vector databases
+10.1007/s10489-022-03546-9,incluir,I índice/motor,Locality sensitive hashing with bit selection
+10.1016/j.jksuci.2020.11.028,excluir,X1 aplicação,Facial image recognition for biometric authentication systems using a combination of geometrical feature points and low-level visual features
+10.5194/isprs-archives-xlviii-1-w2-2023-1059-2023,excluir,X3 fora do tema,VIEW GRAPH CONSTRUCTION FOR LARGE-SCALE UAV IMAGES: AN EVALUATION OF STATE-OF-THE-ART METHODS
+10.1016/j.ins.2024.120521,excluir,X3 fora do tema,A distributed attribute reduction based on neighborhood evidential conflict with Apache Spark
+10.1109/access.2026.3724578,excluir,X1 aplicação,Semantic Skyline : Multi-Embedding Skyline Query Processing for RAG Workloads in Vector Databases
+10.2118/1225-0010-jpt,excluir,X1 aplicação,Image Hashing and Vector Databases Improve Detection of Fraud in Financial Statements
+10.1109/access.2026.3701709,excluir,X1 aplicação,Querying Beyond Keywords: Translating Natural Language to Elasticsearch DSL With Vector Search Support
+10.3390/app122211523,excluir,X2 representação,3D Model Retrieval Algorithm Based on DSP-SIFT Descriptor and Codebook Combination
+10.1007/s44163-026-01665-7,excluir,X3 fora do tema,Synergistic fusion of handcrafted descriptors and deep convolutional neural network features for improved content-based image retrieval
+10.1117/12.2254368,excluir,X1 aplicação,Automatic multi-label annotation of abdominal CT images using CBIR
+10.1109/taslp.2024.3486227,excluir,X2 representação,FlowHash: Accelerating Audio Search With Balanced Hashing via Normalizing Flow
+10.1109/access.2025.3538591,excluir,X3 fora do tema,Fusion of Hand Biometrics for Border Control Involving Fingerprint and Finger Vein
+10.55041/ijsrem41430,excluir,X1 aplicação,Document Vectorization for Large-Scale Information Retrieval Systems
+10.3390/s20185117,excluir,X3 fora do tema,NCC Based Correspondence Problem for First- and Second-Order Graph Matching
+10.1109/tcsvt.2016.2592322,excluir,X3 fora do tema,Fast Optical Flow Estimation Without Parallel Architectures
+10.1186/s13640-020-00497-4,excluir,X2 representação,Minimal residual ordinal loss hashing with an adaptive optimization mechanism
+10.1609/aaai.v38i1.27753,excluir,X2 representação,Neural Embeddings for kNN Search in Biological Sequence
+10.1109/tpami.2026.3659463,excluir,X3 fora do tema,A CUR Decomposition-Based Mix-Order Framework for Large-Scale Hypergraph Matching
+10.1109/hora52670.2021.9461320,excluir,X3 fora do tema,Detailed Investigation and Comparison of Various Binarization Algorithms for Hashing
+10.33545/27076571.2023.v4.i2a.162,excluir,X1 aplicação,Smart visual search engines for e-commerce: Leveraging deep feature embeddings for enhanced product retrieval
+10.1007/s41870-024-02007-5,excluir,X1 aplicação,Approaches for lyrics song seeking: a case study for Vietnamese song
+10.1145/3514221.3517831,excluir,X3 fora do tema,Faster and Better Solution to Embed Lp Metrics by Tree Metrics
+10.1002/cpe.5416,excluir,X1 aplicação,Searching source code fragments using incremental clustering
+10.1109/tifs.2024.3488501,excluir,X3 fora do tema,SemantiChain: A Trust Retrieval Blockchain Based on Semantic Sharding
+10.1109/tci.2017.2736980,excluir,X2 representação,Hash Ranking With Weighted Asymmetric Distance for Image Search
+10.1049/icp.2026.1692,excluir,X1 aplicação,Research on multimodal large model-driven intelligent semantic generation technology for electric power operation scenarios
+10.3390/aerospace12080654,excluir,X3 fora do tema,A CAD-Based Method for 3D Scanning Path Planning and Pose Control
+10.1109/safeprocess52771.2021.9693634,excluir,X3 fora do tema,Expert-augmented Data-driven Safety Level Assessment Scheme with Incremental Learning
+10.3390/ai6050093,excluir,X3 fora do tema,Personalized Non-Player Characters: A Framework for Character-Consistent Dialogue Generation
+10.3390/math11061546,excluir,X1 aplicação,Privacy-Preserving Public Route Planning Based on Passenger Capacity
+10.1609/aaai.v38i9.28934,excluir,X3 fora do tema,Relational Programming with Foundational Models
+10.1186/s13677-025-00833-x,excluir,X1 aplicação,Edge computing-enabled scalable health training log analysis with locality-sensitive hashing for similarity search
+10.1007/s42001-025-00453-0,excluir,X3 fora do tema,Simulating human responses to environmental messaging
+spatial and temporal modeling for human activity recognition,excluir,X3 fora do tema,Spatial and Temporal Modeling for Human Activity Recognition from Multimodal Sequential Data
+10.1109/access.2024.3511339,excluir,X3 fora do tema,Dealing With Class Imbalance in Uplift Modeling-Efficient Data Preprocessing via Oversampling and Matching
+10.1049/icp.2026.1931,excluir,X1 aplicação,From blueprint to quote in minutes: a lightweight CLIP-based solution for drawing similarity search
+10.37943/25nvvs5297,excluir,X1 aplicação,SCALABLE NEAR-DUPLICATE DETECTION IN KAZAKH SCIENTIFIC TEXTS VIA SEMANTIC EMBEDDINGS AND OPTIMIZED CANDIDATE FILTERING
+10.1016/j.compstruc.2025.107843,excluir,X3 fora do tema,Massively parallel tandem traversal of bounding volume hierarchies for geometric queries on distributed meshes
+10.1088/1742-6596/2575/1/012002,excluir,X3 fora do tema,A Fast Image Matching Method Based on Improved SURF
+10.7717/peerj-cs.3525,excluir,X1 aplicação,QA-SQL: query-augmented SQL generation using few-shot prompting with data augmentation
+10.1145/3546074,excluir,X3 fora do tema,Generic Techniques for Building Top- k Structures
+10.1007/s00521-020-05336-1,incluir,I índice/motor,Efficient locality-sensitive hashing over high-dimensional streaming data
+10.1504/ijhpcn.2016.076231,excluir,X3 fora do tema,Parallel computing of texture-optimisation-based flow visualisation on CUDA
+toggling and circular partial distortion elimination algorit,excluir,X3 fora do tema,Toggling and Circular Partial Distortion Elimination Algorithms to Speedup Speaker Identification based on Vector Quantization
+10.1109/lca.2021.3102224,excluir,X3 fora do tema,Chopping off the Tail: Bounded Non-Determinism for Real-Time Accelerators
+10.11591/ijece.v9i4.pp2556-2563,excluir,X3 fora do tema,Mobile Location Indexing Based On Synthetic Moving Objects
+10.36244/icj.2025.4.1,excluir,X1 aplicação,Evaluation of Embedding Models for Hungarian Question-Answer Retrieval on Domain-Specific and Public Benchmarks
+10.3390/e28040452,excluir,X3 fora do tema,Causal Interpretation of DBSCAN Algorithm: A Dynamic Modeling for Epsilon Estimation
+10.14778/3811243.3811246,incluir,I índice/motor,Balancing the Blend: An Experimental Analysis of Trade-Offs in Hybrid Search
+10.1137/16n974188,excluir,X3 fora do tema,Special Section on Two Themes: CSE Software and Big Data in CSE
+10.47839/ijc.23.4.3771,excluir,X3 fora do tema,Developing a Third-Party API to Enhance Image Documents at the University of Mosul Data Center
+10.17485/ijst/2016/v9i24/96110,incluir,I índice/motor,Efficient Search for Data with Numerical and Categorical Attributes Based on Dual Locality-Sensitive Hashing
+10.1145/3639317,excluir,X3 fora do tema,RITA: Group Attention is All You Need for Timeseries Analytics
+10.1016/j.procs.2025.02.055,excluir,X1 aplicação,Leveraging Personal Assistants for Enhanced Access to Cultural Knowledge: A Case Study
+10.1109/tpami.2026.3687009,excluir,X3 fora do tema,Suppressing Gradient Conflict for Generalizable Deepfake Detection
+10.5120/ijca2025925279,excluir,X1 aplicação,The Evolution of Search Engines: From Keyword Matching to AI-Powered Understandin
+10.3390/bdcc10050156,excluir,X1 aplicação,A Three-Tier Hybrid Architecture for an Admissions Dialogue Assistant with Graph-Aware Context Routing
+10.3390/electronics14132618,excluir,X3 fora do tema,MSP-EDA: Multivariate Time Series Forecasting Based on Multiscale Patches and External Data Augmentation
+10.3390/s26041081,excluir,X1 aplicação,A Generative AI–Based Technical Data Extraction Tool for IoT Application Systems
+10.14778/3734839.3734845,excluir,X1 aplicação,Birdie: Natural Language-Driven Table Discovery Using Differentiate Search Index
+10.3390/fi18020086,excluir,X1 aplicação,Semantic Search for System Dynamics Models Using Vector Embeddings in a Cloud Microservices Environment
+10.15587/1729-4061.2017.108449,excluir,X3 fora do tema,Estimation of accuracy in determining the translational velocity of a video camera using data from optical flow
+10.1007/s11042-026-21882-7,excluir,X1 aplicação,A scalable and semantic pipeline for efficient video indexing and person retrieval
+10.47191/ijmcr/v13i3.12,excluir,X1 aplicação,Mining Data for Music Recognition in Big Data Using Locality-Sensitive Hashing (LSH) Algorithm
+an image indexing and region based on color and texture,excluir,X2 representação,An Image Indexing and Region based on Color and Texture
+10.1109/tifs.2025.3553067,incluir,I índice/motor,On the Vulnerability of Retrieval in High Intrinsic Dimensionality Neighborhood
+10.1007/s44443-026-01042-5,excluir,X3 fora do tema,Deep contrastive learning–based redundancy elimination for similar data in cloud storage systems
+10.3390/info17080723,excluir,X1 aplicação,Leveraging Transformer Embeddings for Real-Time Discovery of Malicious URL Campaigns in the Generative-AI Threat Era
+10.17762/msea.v70i1.2308,excluir,X2 representação,W-Tree Indexing For Fast Visual Word Generation
+10.1016/j.neunet.2025.108355,excluir,X3 fora do tema,Result constraint behavior cloning for offline reinforcement learning
+10.1109/tkde.2025.3592074,excluir,X3 fora do tema,"Precise Bayes Regression: Approaching Optimality, Using Multi-Dimensional Space Partitioning Trees"
+10.4018/ijghpc.336474,excluir,X3 fora do tema,An Approach for Detecting Local Outliers in Grid Queries
+10.5120/ijca2020920564,excluir,X2 representação,Minimal Similarity Loss Hashing based on Optimized Self-taught Clustering Method
+10.1038/s41598-026-65239-4,excluir,X1 aplicação,Task geometry alignment enables parameter independent and accurate genomic search
+10.3390/app16125984,excluir,X3 fora do tema,Resilient Edge-IVA: Perception-Aware Adaptive Control for Stable Real-Time Analytics on Resource-Constrained Devices
+10.1016/j.cma.2026.119428,excluir,X3 fora do tema,Adaptive multi-fidelity structural optimization under fluid-structure interaction
+10.1038/s41598-026-54524-x,excluir,X3 fora do tema,Robust rigid registration via maximum correntropy criterion: a novel approach
+10.1038/s41598-026-47470-1,excluir,X1 aplicação,AIDx: a locally deployable AI system for physician clinical decision support
+10.1299/jsmermd.2017.2p1-h04,excluir,X3 fora do tema,The Proposal of Path Planning for Sweeping Robot with Movement Instability
+10.1145/3811372,excluir,X3 fora do tema,Soft Anisotropic Diagrams for Differentiable Image Representation
+10.1016/j.optlastec.2026.115631,excluir,X3 fora do tema,Robust phase unwrapping for iToF based on orthogonal projection and optimal frequency selection
+10.1007/s44163-026-01151-0,excluir,X3 fora do tema,A fast image matching algorithm based on locality-sensitive hashing
+10.5302/j.icros.2026.25.0314,excluir,X3 fora do tema,Image Registration Based on Correspondence of Seabed Structures Reflecting the Sensor Characteristics of Scanning Sonar
+10.3126/injet.v2i2.78597,excluir,X1 aplicação,Semantic Similarity Analysis for Exam Questions Using Sentence Transformer Model
+10.14445/22312803/ijctt-v72i12p118,excluir,X1 aplicação,Advancements in File Similarity Techniques: Traditional and Modern Approaches for Malware Detection
+10.1007/s10044-025-01462-5,excluir,X3 fora do tema,GGNN: group-guided nearest neighbors for efficient image matching
+10.1007/s44163-026-01780-5,excluir,X1 aplicação,AI-powered knowledge engines as research infrastructure for systematic knowledge discovery
+10.32604/cmc.2026.081005,excluir,X1 aplicação,From Static to Streaming: A Systematic Review and Event-Sourced Framework for GraphRAG in AIOps
+10.30574/wjaets.2025.15.2.0633,excluir,X1 aplicação,Data modeling best practices for AI-driven applications: Architectures for scale and efficiency
+10.1016/j.procs.2026.02.133,excluir,X1 aplicação,Prompt Tuning and Retrieval in Open-Vocabulary Object Detection for Configurable Robot Vision
+10.14778/3827998.3828107,excluir,X3 fora do tema,RSR-core: A High-Performance Engine for Low-Bit Matrix-Vector Multiplication
+10.1002/ksa.70286,excluir,X3 fora do tema,Living publications: How interactive artificial intelligence platforms are transforming research communication
+10.47164/ijngc.v14i4.1121,excluir,X3 fora do tema,Towards Conceptualization Of A Prototype For Quantum Database: A Complete Ecosystem
+10.14569/ijacsa.2026.0170488,excluir,X1 aplicação,An Identity-Aware Privacy-Preserving Deep Learning Framework for Culturally Sensitive Image Sharing
+10.56975/tijer.v12i6.158399,excluir,X3 fora do tema,The Rise of AI in Cloud Network Capacity Planning and Predictive Maintenance
+10.11648/j.ajai.20261001.23,excluir,X3 fora do tema,An Efficient and Deterministic Object Recognition System
+10.69739/sjet.v2i2.712,excluir,X3 fora do tema,StudSar: A Neural Associative Memory System for Artificial Intelligence
+10.1016/j.ascom.2025.101014,excluir,X3 fora do tema,Encapsulating textual contents into a MOC data structure for advanced applications
+10.36930/40350412,excluir,X1 aplicação,LLMAGENTNET: A COLLABORATIVE NETWORK OF AUTONOMOUS AI AGENTS FOR COMPLEX TASK EXECUTION
+10.24908/pceea.2025.19582,excluir,X3 fora do tema,AI Enabled Automated Student Q&A Tool: Prof Notes AI
+10.1109/tkde.2013.70,excluir,X2 representação,EMR: A Scalable Graph-Based Ranking Model for Content-Based Image Retrieval
+10.14778/3685800.3685905,excluir,X1 aplicação,"Chat2Data: An Interactive Data Analysis System with RAG, Vector Databases and LLMs"
+10.1109/tip.2015.2421443,excluir,X2 representação,Neighborhood Discriminant Hashing for Large-Scale Image Retrieval
+10.1109/tip.2017.2736343,excluir,X3 fora do tema,Fusion of Deep Learning and Compressed Domain Features for Content-Based Image Retrieval
+10.1109/tip.2014.2372619,excluir,X2 representação,Content-Based Image Retrieval Using Features Extracted From Halftoning-Based Block Truncation Coding
+10.1109/tip.2012.2188809,excluir,X2 representação,Local Tetra Patterns: A New Feature Descriptor for Content-Based Image Retrieval
+10.1109/tcsvt.2014.2358011,excluir,X2 representação,Content-Based Image Retrieval Using Error Diffusion Block Truncation Coding Features
+10.1016/j.ins.2013.12.030,excluir,X2 representação,A scalable re-ranking method for content-based image retrieval
+10.1016/j.jvcir.2015.07.012,excluir,X2 representação,Semantic content-based image retrieval: A comprehensive study
+10.1016/j.phpro.2012.03.273,excluir,X3 fora do tema,Combining Nearest Neighbor Search with Tabu Search for Large-Scale Vehicle Routing Problem
+10.1080/20964471.2018.1432115,excluir,X3 fora do tema,Big spatial vector data management: a review
+10.26833/ijeg.383054,excluir,X3 fora do tema,Real time vector database updating system: a case study for Turkish topographic vector database (Topovt)
+10.1016/j.forsciint.2012.10.031,excluir,X1 aplicação,Image copy-move forgery detection based on polar cosine transform and approximate nearest neighbor searching
+10.1785/0120170011,excluir,X1 aplicação,Rapid and Robust Cross‐Correlation‐Based Seismic Signal Identification Using an Approximate Nearest Neighbor Method
+10.3390/math12233787,excluir,X3 fora do tema (amostra de validação),Optimizing Euclidean Distance Computation
+10.1109/icde53745.2022.00233,excluir,X3 fora do tema (amostra de validação),LAN: Learning-based Approximate k-Nearest Neighbor Search in Graph Databases
+10.1155/2018/3702808,excluir,X3 fora do tema (amostra de validação),On Detecting and Removing Superficial Redundancy in Vector Databases
+10.1109/tpami.2025.3610211,excluir,X3 fora do tema (amostra de validação),Efficient Nearest Neighbor Search Using Dynamic Programming
+10.1109/tkde.2023.3329145,excluir,X3 fora do tema (amostra de validação),An Index for Set Intersection With Post-Filtering
+10.1145/3767716,excluir,"X3 fora do tema (teórico, sem avaliação empírica) (amostra de validação)","Proximity Graphs for Similarity Search: Fast Construction, Lower Bounds, and Euclidean Separation"
+10.1142/s0218001420590077,excluir,X1 aplicação (amostra de validação),A Meta-Algorithm for Improving Top-N Prediction Efficiency of Matrix Factorization Models in Collaborative Filtering
+10.1109/tcyb.2018.2882908,excluir,X2 representação (amostra de validação),Adversarial Examples for Hamming Space Search
+10.35629/5252-0702115129,excluir,X3 fora do tema,"Temporal Embeddings in AI-Driven Vector Search Systems (comitê rodada 1: proposta sem avaliação empírica, não é revisão sistematizada)"

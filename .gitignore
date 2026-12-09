@@ -1,0 +1,7 @@
+dados/cache_openalex.json
+__pycache__/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out

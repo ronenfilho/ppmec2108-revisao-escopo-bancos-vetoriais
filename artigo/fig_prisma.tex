@@ -1,0 +1,44 @@
+% Fluxograma PRISMA-ScR, compilado à parte: tectonic fig_prisma.tex
+% (o TikZ não carrega junto com a classe da IEEE Access no XeTeX)
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[
+  font=\fontsize{8}{9.6}\selectfont, execute at begin node={\hyphenpenalty=10000},
+  caixa/.style={draw=black!60, rounded corners=1.5pt, align=center, inner sep=3pt,
+                minimum height=0.8cm, text width=#1},
+  caixa/.default=5.6cm,
+  lateral/.style={caixa=3.0cm},
+  fonte/.style={caixa=2.75cm},
+  seta/.style={-{Latex[length=1.6mm]}, black!70},
+  etapa/.style={fill=black!8, rounded corners=1.5pt, minimum width=0.42cm, inner sep=0pt}]
+% coordenadas: coluna principal centrada em x=0
+\node[fonte] (a) at (-3.15, 0) {A. Busca estruturada\\ $n=879$};
+\node[fonte] (b) at ( 0.00, 0) {B. Consultas temáticas\\ $n=95$};
+\node[fonte] (c) at ( 3.15, 0) {C. Adições dirigidas\\ $n=35$};
+\node[caixa] (id)   at (0,-1.45) {Registros localizados\\ $n=1{.}009$};
+\node[caixa] (tri)  at (0,-2.95) {Registros triados por título,\\ resumo e palavras-chave\\ $n=931$};
+\node[caixa] (inc)  at (0,-4.45) {Incluídos no mapa de evidências\\ $n=368$ (294 com resumo)};
+\node[caixa] (core) at (0,-5.95) {Extração aprofundada dos estudos centrais\\ $n=28$ (14 no texto completo,\\ 13 por trechos e 1 pelo resumo)};
+\node[lateral] (dup) at (4.9,-1.45) {Duplicatas removidas\\ $n=78$};
+\node[lateral, align=left] (exc) at (4.9,-2.95) {Excluídos: $n=563$\\ X1 aplicação: 221\\ X2 representação: 175\\ X3 fora do tema: 167};
+\draw[seta] (a.south) -- ++(0,-0.3) -| ([xshift=-0.3cm]id.north);
+\draw[seta] (b.south) -- (id.north);
+\draw[seta] (c.south) -- ++(0,-0.3) -| ([xshift=0.3cm]id.north);
+\draw[seta] (id) -- (tri);
+\draw[seta] (tri) -- (inc);
+\draw[seta] (inc) -- (core);
+\draw[seta] (id.east) -- (dup.west);
+\draw[seta] (tri.east) -- (exc.west);
+% faixas das etapas, à esquerda
+\node[etapa, minimum height=2.45cm] (e1) at (-4.95,-0.73) {};
+\node[rotate=90, font=\fontsize{8}{9.6}\selectfont\bfseries] at (e1) {Identificação};
+\node[etapa, minimum height=1.35cm] (e2) at (-4.95,-2.95) {};
+\node[rotate=90, font=\fontsize{8}{9.6}\selectfont\bfseries] at (e2) {Triagem};
+\node[etapa, minimum height=2.55cm] (e3) at (-4.95,-5.2) {};
+\node[rotate=90, font=\fontsize{8}{9.6}\selectfont\bfseries] at (e3) {Inclusão};
+\end{tikzpicture}
+\end{document}

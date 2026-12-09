@@ -1,0 +1,293 @@
+% Trabalho Final de PPMEC2108 — revisão de escopo, no template da IEEE Access.
+% Classe adaptada para o tectonic (XeTeX): ieeeaccess-tectonic.cls (ver ../template-ieee-access/).
+% Compilar dentro desta pasta: tectonic revisao-escopo.tex
+\documentclass{ieeeaccess-tectonic}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage[brazil]{babel}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[hidelinks]{hyperref}
+
+% Rótulos da classe em português
+\makeatletter
+\def\abstracttitle{{\color{accessblue}\abstractheadfont RESUMO}\space}
+\def\indextitle{{\color{accessblue}\indexheadfont PALAVRAS-CHAVE}\space}
+\makeatother
+% Rodapé: volume e ano da IEEE Access em 2026
+\gdef\thevol{14}\gdef\theyear{2026}
+\addto\captionsbrazil{%
+  \renewcommand{\tablename}{TABELA}%
+  \renewcommand{\figurename}{FIGURA}%
+  \renewcommand{\refname}{REFERÊNCIAS}}
+\newcommand{\eg}{por exemplo}
+
+\begin{document}
+\history{Manuscrito preparado como Trabalho Final da disciplina PPMEC2108 (UnB), em dezembro de 2026. Formatado segundo o modelo da IEEE Access.}
+\doi{a ser atribuído}
+
+\title{Bancos de Dados Vetoriais para Recuperação Multimodal de Imagens em Larga Escala: Uma Revisão de Escopo}
+\author{\uppercase{Ronen R. S. Filho}\authorrefmark{1}}
+\address[1]{Programa de Pós-Graduação em Sistemas Mecatrônicos (PPMEC), Faculdade de Tecnologia, Universidade de Brasília, Brasília, DF, Brasil}
+\tfootnote{Trabalho elaborado na disciplina PPMEC2108 -- Metodologia de Pesquisa e Redação Científica (Prof. Jones Yudi), como revisão de literatura associada ao projeto de dissertação de mestrado do autor.}
+
+\markboth
+{R. R. S. Filho: Bancos de Dados Vetoriais para Recuperação Multimodal de Imagens: Revisão de Escopo}
+{R. R. S. Filho: Bancos de Dados Vetoriais para Recuperação Multimodal de Imagens: Revisão de Escopo}
+
+\corresp{Autor correspondente: Ronen R. S. Filho.}
+
+\begin{abstract}
+A recuperação de imagens por similaridade em acervos grandes depende de índices de busca aproximada por vizinhos mais próximos e dos bancos de dados vetoriais que os operam. A literatura cresce depressa, mas de forma fragmentada: índices, atualização contínua do acervo, consultas multimodais, métricas de relevância e ajuste de parâmetros costumam ser estudados em separado. Esta revisão de escopo, conduzida conforme Arksey e O'Malley e relatada segundo as diretrizes para revisões de escopo, mapeou como esses eixos são avaliados e onde se cruzam. Foram reunidos 1.009 registros em três fontes; após a remoção de 78 duplicatas e a triagem de 931 registros, 368 foram mapeados e 28 estudos centrais foram analisados em profundidade. A codificação automática dos eixos concordou de forma moderada a substancial com a leitura manual (kappa de 0,55 a 0,80). Os índices em grafo dominam (38\% dos registros), e a produção de 2025 e 2026 responde por 44\% do total. A qualidade da busca depois de inserções e remoções foi medida sobretudo no nível do índice e contra o vizinho exato; nos motores completos, a atualização aparece em geral como custo, com duas exceções parciais (uma camada de \textit{cache} e um banco de dados operacional). Nenhum dos registros de atualização revisados mede relevância além do vizinho exato, e os ajustadores automáticos só incluem a fusão de modalidades em uma exceção e não incluem a política de atualização. A lacuna é, portanto, uma combinação de eixos no nível do motor.
+\end{abstract}
+
+\begin{keywords}
+Ajuste de parâmetros, atualização de índices, banco de dados vetorial, busca aproximada por vizinhos mais próximos, recuperação de imagens, recuperação multimodal, revisão de escopo.
+\end{keywords}
+
+\titlepgskip=-21pt
+
+\maketitle
+
+\section{Introdução}
+\label{sec:intro}
+
+\PARstart{A}{} recuperação de imagens por conteúdo passou a operar sobre vetores densos (\textit{embeddings}) produzidos por redes neurais. Uma imagem, um trecho de texto ou uma consulta que combine os dois é representada como um ponto em um espaço de centenas de dimensões, e recuperar é encontrar os pontos mais próximos da consulta. Como comparar a consulta com todo o acervo é inviável em milhões ou bilhões de itens, os sistemas usam índices de busca aproximada por vizinhos mais próximos (ANN, do inglês \textit{approximate nearest neighbor}), que trocam um pouco de exatidão por ordens de grandeza de velocidade \cite{johnson2021faiss,malkov2020hnsw,subramanya2019diskann}. Esses índices são hoje operados por bancos de dados vetoriais, que acrescentam persistência, filtragem por atributos e um ciclo contínuo de inserção e remoção \cite{wang2021milvus,pan2024survey}.
+
+Para quem projeta um sistema de recuperação de imagens, as decisões não se resumem à escolha do índice. É preciso decidir como o acervo é atualizado, como consultas por imagem e por texto são combinadas, como a qualidade é medida e como os parâmetros são ajustados. Cada uma dessas decisões tem literatura própria, mas não está claro quanto elas foram estudadas em conjunto. Revisões anteriores cobrem famílias de índices \cite{wang2021survey,li2020ann,matsui2018pq}, sistemas de bancos vetoriais \cite{pan2024survey,taipalus2024,xie2026advances}, busca filtrada \cite{chronis2025filtered} e \textit{benchmarks} \cite{aumuller2020,azizi2025}; nenhuma, até onde se verificou, cruza esses eixos com a atualização do acervo e com métricas de relevância.
+
+Este trabalho é uma revisão de escopo. A escolha decorre do estágio do projeto de pesquisa a que se vincula: o problema da dissertação está formulado, mas o campo é amplo, heterogêneo e cresce depressa, e a pergunta que importa nesse momento é \emph{o que já foi estudado, como e onde estão as lacunas}, e não qual é o efeito de uma intervenção específica. Esse é o propósito declarado das revisões de escopo \cite{arksey2005,munn2018}. Uma revisão sistemática exigiria uma pergunta estreita e desfechos comparáveis entre estudos, o que não existe aqui, porque cada trabalho mede qualidade e custo de um jeito; uma revisão integrativa pressupõe um corpo de evidências mais maduro para ser criticado e sintetizado; e uma revisão narrativa não ofereceria a reprodutibilidade de busca e seleção que a revisão de escopo exige \cite{grant2009}. A revisão de escopo também é adequada como etapa anterior a uma revisão sistemática, delimitando onde ela faria sentido \cite{munn2018,peters2020}.
+
+As contribuições são: (i) um mapa de evidências de 368 estudos sobre busca vetorial e bancos vetoriais, codificado em cinco eixos conceituais com concordância verificada; (ii) a extração aprofundada de 28 estudos centrais; e (iii) a caracterização da lacuna como uma \emph{combinação} de eixos no nível do motor, com as evidências que a delimitam.
+
+O texto segue a seguinte organização. A Seção~\ref{sec:metodo} descreve o protocolo. A Seção~\ref{sec:resultados} apresenta a seleção, o mapa e a síntese por questão. A Seção~\ref{sec:discussao} discute os achados e as limitações, e a Seção~\ref{sec:conclusao} conclui.
+
+\section{Método}
+\label{sec:metodo}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.74\textwidth]{fig_prisma.pdf}
+\caption{Fluxo de seleção, no formato do PRISMA-ScR. Os excluídos incluem os oito registros mal incluídos revelados pelas amostras de validação. Os 35 estudos da fonte C foram incluídos diretamente, sem passar pelas regras de triagem.}
+\label{fig:prisma}
+\end{figure*}
+
+\subsection{Referencial e protocolo}
+A revisão seguiu as cinco etapas de Arksey e O'Malley \cite{arksey2005} (questão, identificação, seleção, extração e síntese), com os refinamentos de Levac et al.\ \cite{levac2010} e do Joanna Briggs Institute \cite{peters2020}, e é relatada conforme os itens aplicáveis da extensão do PRISMA (\textit{Preferred Reporting Items for Systematic Reviews and Meta-Analyses}) para revisões de escopo, o PRISMA-ScR \cite{tricco2018}. A organização em tópicos e subtópicos antes da localização das referências segue a proposta de Deb et al.\ \cite{deb2019}, e o mapeamento por categorias segue as diretrizes de estudos de mapeamento em engenharia de software \cite{petersen2015}. O protocolo não foi registrado previamente; todos os passos são executados por \textit{scripts} versionados, que permitem refazer a busca, a triagem e as contagens.
+
+\subsection{Questão de pesquisa}
+A questão foi estruturada pelo mnemônico PCC (população, conceito e contexto) \cite{peters2020}. \textbf{População:} índices de busca aproximada por vizinhos mais próximos e motores ou bancos de dados vetoriais. \textbf{Conceito:} como esses sistemas são configurados e avaliados quanto a escala, atualização do acervo, consultas multimodais, qualidade e ajuste de parâmetros. \textbf{Contexto:} recuperação em larga escala, com atenção a acervos de imagens. A questão geral, \emph{como a literatura avalia a configuração de índices e motores vetoriais e em que medida esses eixos são estudados em conjunto?}, desdobra-se em cinco questões de revisão (QR):
+\begin{itemize}
+\item \textbf{QR1:} que famílias de índices e que escalas são estudadas?
+\item \textbf{QR2:} como é avaliada a atualização do acervo (inserções e remoções)?
+\item \textbf{QR3:} como são tratadas as consultas multimodais e a fusão de modalidades?
+\item \textbf{QR4:} que métricas de qualidade são usadas, e quando a relevância vai além do vizinho exato?
+\item \textbf{QR5:} o ajuste de parâmetros é estudado, e quais dimensões entram no espaço de ajuste?
+\end{itemize}
+
+\subsection{Fontes e estratégia de busca}
+A base principal foi o OpenAlex \cite{priem2022openalex}, índice aberto e multidisciplinar que agrega Crossref, repositórios e anais de conferências, e que cobre os veículos centrais da área (PVLDB, SIGMOD/PACMMOD, ICDE, NeurIPS, IEEE TPAMI e TKDE). Foram usadas três fontes:
+\begin{itemize}
+\item \textbf{A. Busca estruturada} (29/09/2026, exportada em 01/10/2026), em título e resumo, com a estrutura \texttt{B1 AND (B2 OR B3) NOT ruído}. B1 reúne termos de busca vetorial e por vizinhos aproximados; B2, de indexação, escala, dinâmica e avaliação (inclui HNSW, o grafo hierárquico de mundos pequenos navegáveis); B3, de recuperação visual e multimodal (inclui CLIP, modelo que representa texto e imagem no mesmo espaço; Tabela~\ref{tab:string}). Filtros: 2016--2026, artigos, revisões e artigos de conferência, periódicos e conferências, inglês e Ciência da Computação. Resultado: 879 registros.
+\item \textbf{B. Consultas temáticas} (29/09/2026): nove consultas, uma por subtópico (índices em grafo, larga escala, bancos vetoriais, quantização, busca filtrada, índices dinâmicos, recuperação texto--imagem, recuperação de imagens por conteúdo e \textit{benchmarks}), com os 12 registros mais relevantes de cada, no período 2012--2026. Resultado: 95 registros.
+\item \textbf{C. Adições dirigidas} (até 08/12/2026): 35 estudos identificados por bola de neve a partir dos estudos centrais e por uma busca de refutação, isto é, uma busca deliberada por trabalhos que contradissessem as afirmações de ausência. Incluem \textit{preprints}, tratados como literatura cinzenta. Um deles (PGTuner \cite{duan2025pgtuner}) não está indexado no OpenAlex e entrou com os metadados do arXiv. Dois (Quake e Ada-IVF, QR2) foram acrescentados em 08/12/2026, numa busca de refutação complementar sobre manutenção adaptativa de índices.
+\end{itemize}
+As duplicatas foram removidas por DOI e por título normalizado.
+
+\begin{table}[!t]
+\caption{Blocos da busca estruturada (fonte A), aplicados a título e resumo.}
+\label{tab:string}
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.9cm}>{\raggedright\arraybackslash}p{7.2cm}@{}}
+\toprule
+\textbf{Bloco} & \textbf{Termos (OR dentro do bloco)} \\
+\midrule
+B1 & ``approximate nearest neighbor(ur)'', ``nearest neighbor search'', ``vector search'', ``vector similarity search'', ``vector database'' \\
+B2 & ``graph-based'', ``proximity graph'', HNSW, quantization, ``inverted file'', billion, ``large-scale'', filtered, hybrid, dynamic, insertion, update, ``experimental evaluation'', benchmark, ``data layout'' \\
+B3 & ``image retrieval'', multimodal, ``cross-modal'', ``vision-language'', CLIP, ``visual search'', ``image embedding'' \\
+NOT & ``vehicle routing'', ``ant colony'', ``load balancing'', geographic, GIS, seismic \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Critérios de elegibilidade e seleção}
+Foi incluído o registro que propõe, avalia ou compara um índice de busca por vizinhos aproximados, um motor ou banco vetorial, uma métrica ou um procedimento de ajuste dessas estruturas, com avaliação empírica; revisões e levantamentos sobre esses temas foram mantidos como contexto e codificados à parte (15 registros). Em todas as fontes, foram aceitos artigos, artigos de conferência e revisões em inglês, publicados de 2012 a 2026 (a busca estruturada, de 2016 em diante); \textit{preprints} só entraram pela fonte C, como literatura cinzenta. Foram excluídos três tipos de registro:
+\begin{itemize}
+\item \textbf{X1, aplicação:} usa a busca vetorial só como componente, \eg\ em geração aumentada por recuperação, classificação ou recomendação, sem contribuição sobre o índice ou o motor;
+\item \textbf{X2, representação:} a contribuição é o modelo que gera o vetor, como \textit{hashing} supervisionado avaliado por rótulos, \textit{embeddings} ou pré-treino visão--linguagem;
+\item \textbf{X3, fora do tema:} vizinhos mais próximos em outro sentido (geometria em poucas dimensões, agrupamento, trajetórias) ou proposta sem avaliação empírica (exceto revisões).
+\end{itemize}
+A triagem por título, resumo e palavras-chave foi feita em duas camadas. Regras de termos produziram uma decisão provisória; em seguida, os títulos de todos os grupos (incluídos, excluídos e incertos) foram revisados manualmente, e 320 decisões foram corrigidas ou confirmadas uma a uma. Os estudos da fonte C foram incluídos diretamente, depois de lidos (texto completo, trechos ou, no caso de Turan et al., só o resumo), sem passar pelas regras de triagem. A seleção foi feita por um único revisor.
+
+\subsection{Extração dos dados}
+Cada registro incluído foi codificado em cinco eixos, correspondentes às QR2 a QR5 e à distinção entre índice e motor: \emph{atualização}, \emph{multimodal}, \emph{motor completo}, \emph{relevância} e \emph{ajuste}. Também foram codificados a família de índice, a presença de filtro por atributo, dados de imagem, hardware especializado e o tipo de estudo. A definição de cada eixo é estrita: conta o estudo que \emph{trata} do tema, e não o que só o menciona como motivação (\eg\ ``bancos vetoriais são fundamentais para\ldots'' não codifica \emph{motor completo}). A codificação foi automática, por dicionários de termos aplicados a título, resumo e palavras-chave.
+
+A codificação foi validada em duas amostras aleatórias de 40 registros incluídos com resumo, codificadas manualmente pela leitura do resumo completo. A primeira amostra serviu para calibrar as regras; a segunda, sorteada depois da calibração e disjunta da primeira, mede a concordância relatada (coeficiente $\kappa$ de Cohen \cite{cohen1960}, interpretado segundo Landis e Koch \cite{landis1977}). As duas amostras também verificaram a precisão da inclusão: os registros mal incluídos que elas revelaram foram excluídos da base.
+
+A ausência de estudos que combinem atualização e relevância, central para o achado, não foi deixada à codificação automática: os 40 registros codificados com atualização foram revisados um a um, em busca de qualquer medida de relevância além do vizinho exato (25 pela leitura dos trechos de qualidade no resumo, 12 pelo texto completo ou por trechos e 3 só por título e palavras-chave; planilha \texttt{verificacao\_atualizacao\_relevancia.csv}). Como a regra automática também deixa passar registros de atualização (Seção~\ref{sec:resultados}), uma varredura complementar de termos de atualização nos 328 registros restantes encontrou 18 candidatos, também sem medida de relevância além do vizinho exato, pelo resumo (\texttt{varredura\_atualizacao\_complementar.csv}).
+
+Os 28 estudos centrais tiveram extração aprofundada. A escolha foi intencional, e não uma amostra da literatura: são os estudos que sustentam ou testam as afirmações de ausência da lacuna (atualização, multimodalidade, relevância e ajuste) e os que fixam a referência de comparação entre índices (QR1). Foram 14 lidos por inteiro, 13 por trechos (texto principal, sem apêndices) e 1 só pelo resumo. Quake e Ada-IVF foram lidos por trechos (resumo, introdução e partes da avaliação) e o HNSW-Merger e o TTVI só pelo resumo; os quatro, citados na QR2, ficam fora dos 28 centrais. Para cada um foram registrados o nível do sistema avaliado (índice ou motor), como a atualização é tratada (qualidade ou só custo), o tipo de multimodalidade (consulta cruzada ou fusão), a referência de qualidade (vizinho exato, rótulo ou julgador), o espaço de ajuste e a escala máxima.
+
+\subsection{Síntese}
+A síntese tem uma parte descritiva (frequências por eixo, coocorrência entre eixos e evolução por período) e uma parte temática por questão de revisão, organizada por conceito e não por autor, relacionando hipóteses, condições experimentais, convergências e lacunas \cite{deb2019}. Como é próprio de revisões de escopo, não houve avaliação da qualidade metodológica dos estudos \cite{arksey2005,tricco2018}.
+
+\section{Resultados}
+\label{sec:resultados}
+
+\subsection{Seleção das fontes de evidência}
+A Fig.~\ref{fig:prisma} resume o fluxo. As três fontes somaram 1.009 entradas; todas foram localizadas (o PGTuner, ausente do OpenAlex, entrou com os metadados do arXiv) e 78 eram duplicatas, restando 931 registros únicos. A triagem excluiu 563: 221 aplicações (X1), 175 trabalhos de representação (X2) e 167 fora do tema (X3). Os 368 registros incluídos compõem o mapa; 294 deles (80\%) têm resumo no OpenAlex.
+
+Dos 35 estudos dirigidos (fonte C), 19 (54\%) já tinham sido recuperados pela busca estruturada. Os 16 que ela não captou são \textit{preprints}, artigos de conferência sem o tipo atribuído pelo índice (SIGIR, SOSP, ICDE, NeurIPS) ou registros fora do filtro de área, o que mostra o limite de uma única busca em uma única base.
+
+Na verificação das amostras, 37 de 40 (primeira) e 35 de 40 (segunda) inclusões estavam corretas (cerca de 90\%); os oito registros mal incluídos foram excluídos (já descontados na Fig.~\ref{fig:prisma}). Na amostra de validação, a concordância foi substancial para \emph{motor completo} ($\kappa = 0{,}80$; 6 registros positivos na leitura manual e 6 pela regra), \emph{ajuste} (0,68; 5 e 6) e \emph{multimodal} (0,66; 2 e 1) e moderada para \emph{atualização} (0,55; 5 e 8). Nenhum registro da amostra foi codificado com \emph{relevância}, pela regra ou manualmente. Com 40 registros e poucos positivos por eixo, os $\kappa$ dão só a ordem de grandeza. A divergência em \emph{atualização} tem direção conhecida: a regra marcou 8 registros e a leitura manual, 5, mas a varredura complementar mostra que ela também deixa passar registros (18 candidatos fora dos 40); a contagem desse eixo é, portanto, aproximada, sem direção garantida. O inverso vale para \emph{relevância}: o dicionário não marcou três estudos centrais que medem contra rótulos (MUST, Dimitropoulos e Mamoulis e Elliott e Clark), e a contagem do eixo é um piso.
+
+\subsection{Características dos estudos incluídos}
+A produção acelerou nos dois últimos anos: 2025 e 2026 respondem por 162 dos 368 registros (44\%), contra 77 em todo o período 2016--2019 (Fig.~\ref{fig:anos}). Os índices em grafo são a família mais frequente (139 registros, 38\%), seguidos de quantização (107, 29\%), particionamento (82, 22\%), \textit{hashing} (77, 21\%) e árvores (47, 13\%); as famílias se sobrepõem, porque muitos métodos combinam grafo e quantização ou partição e quantização. Um terço dos registros (134, 36\%) trata de hardware específico (GPU, SSD, memória persistente, FPGA, interconexões de memória e de rede ou execução distribuída). Há 81 estudos de avaliação experimental ou \textit{benchmark} (22\%) e 15 revisões. Apenas 75 registros (20\%) envolvem dados de imagem, e a maioria usa descritores clássicos (SIFT, GIST) ou vetores de redes convolucionais como conjuntos-padrão de teste, e não acervos de imagens como objeto de estudo.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{fig_anos.pdf}
+\caption{Registros incluídos por ano de publicação (2016--2026; sete registros de 2012--2015 vêm das consultas temáticas e não aparecem no gráfico). O ano de 2026 vai até a data das buscas (setembro a dezembro).}
+\label{fig:anos}
+\end{figure}
+
+\subsection{Mapa de evidências}
+A Fig.~\ref{fig:cooc} cruza os eixos. Os eixos isolados têm literatura própria: \emph{filtro} (81 registros), \emph{motor completo} (55), \emph{atualização} (40, aproximado), \emph{ajuste} (29), \emph{multimodal} (25) e \emph{relevância} (5, como piso). As interseções, porém, são escassas: \emph{atualização} cruza com \emph{motor completo} em 6 registros, com \emph{multimodal} em 2 e com \emph{relevância} em nenhum. Só quatro registros acumulam três ou mais desses cinco eixos (Seção~\ref{sec:qr5}; treze, se o filtro por atributo contar como sexto eixo), e nenhum reúne atualização e relevância.
+
+A Fig.~\ref{fig:periodos} mostra que todos os eixos ganharam peso em 2025--2026. \emph{Motor completo} passou de 1\% dos registros em 2016--2019 para 24\%, \emph{atualização} de 4\% para 18\%, \emph{ajuste} de 1\% para 14\% e \emph{multimodal} de 1\% para 12\%. \emph{Relevância} só aparece no último período (3\%). O campo está se deslocando do índice isolado para o sistema completo, sob carga dinâmica, o que torna oportuno mapear as combinações.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{fig_coocorrencia.pdf}
+\caption{Coocorrência entre os eixos nos 368 registros incluídos (codificação automática). A diagonal, em negrito, é o total de cada eixo. Atualização e relevância nunca coocorrem.}
+\label{fig:cooc}
+\end{figure}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{fig_periodos.pdf}
+\caption{Proporção dos registros de cada período que trata de cada eixo (codificação automática; contagem de atualização aproximada).}
+\label{fig:periodos}
+\end{figure}
+
+\begin{table*}[!t]
+\caption{Extração aprofundada dos 28 estudos centrais.}
+\label{tab:centrais}
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}l c c c c c c >{\raggedright\arraybackslash}p{6.0cm}@{}}
+\toprule
+\textbf{Estudo} & \textbf{Nível} & \textbf{Atualiz.} & \textbf{Multim.} & \textbf{Qualidade} & \textbf{Ajuste} & \textbf{Escala máx.} & \textbf{Dados e observações} \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Índices e escala (QR1)}} \\
+FAISS \cite{johnson2021faiss} & I & --- & --- & E & --- & $10^9$ & SIFT1B, Deep1B; adição só em lote \\
+HNSW \cite{malkov2020hnsw} & I & --- & --- & E & --- & $2\times10^8$ & inserção incremental; remoção como trabalho futuro \\
+DiskANN \cite{subramanya2019diskann} & I & --- & --- & E & --- & $10^9$ & grafo em SSD; construção em dias \\
+Azizi et al.\ \cite{azizi2025} & I & --- & X & E & --- & $10^9$ & 12 índices em grafo; coleção texto--imagem sem análise própria \\
+Turan et al.$^{\mathrm{b}}$ \cite{turan2026} & M & --- & --- & E & --- & $1{,}6\times10^6$ & um motor (Milvus), seis algoritmos; \textit{embeddings} visuais \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Atualização (QR2)}} \\
+FreshDiskANN$^{\mathrm{a}}$ \cite{singh2021freshdiskann} & I & Q & --- & E & --- & $8\times10^8$ & ciclos de fusão em SSD durante uma semana \\
+SPFresh \cite{xu2023spfresh} & I & Q & --- & E & --- & $10^9$ & atualização local em partições; 1\% ao dia \\
+Wolverine \cite{liu2025wolverine} & I & Q & --- & E & --- & $10^8$ & reparo de caminhos; 100 rodadas e janela deslizante \\
+DIGRA \cite{jiang2025digra} & I & Q & X & E & --- & $10^6$ & filtro por faixa; lotes de 10\% e 20\%; texto via CLIP \\
+Big-ANN'23$^{\mathrm{c}}$ \cite{simhadri2025bigann} & I & Q & X & E & --- & $10^7$ & trilhas de fluxo contínuo, filtrada e fora da distribuição \\
+CANDOR-Bench$^{\mathrm{c}}$ \cite{wang2026candor} & I & Q & --- & E & --- & n.i. & 19 algoritmos; deriva de distribuição e de modalidade \\
+PQR-Search$^{\mathrm{a,c}}$ \cite{loh2026pqr} & I & Q & X & E & --- & $10^6$ & \textit{recall} por consulta; texto sobre imagens \\
+GaussDB-Vector \cite{sun2025gaussdb} & M & C & --- & E & --- & $10^{10}$ & SIFT e GIST; vazão cai 5\%--15\% sob atualização \\
+Ramasubbareddy et al.\ \cite{ramasubbareddy2026} & M & C & --- & E & --- & $5\times10^4$ & FAISS, Milvus, Qdrant e pgvector; CLIP; \textit{recall} antes das atualizações \\
+Aker \cite{aker2026} & M & Q$^{\mathrm{d}}$ & --- & E & --- & $10^7$ & \textit{cache} de resultados no pgvector; \textit{recall}@10 após 5\% de inserções e 5\%--25\% de remoções simuladas ($10^6$) \\
+Azure Cosmos DB$^{\mathrm{c}}$ \cite{cosmos2025} & M & Q & --- & E & --- & $10^7$ & DiskANN dentro de um banco operacional; \textit{recall}@10 estável em sequências de inserção e remoção (Wikipedia-10M, MSTuring1M) \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Multimodalidade (QR3)}} \\
+DEG \cite{yin2025deg} & I & --- & F & E & --- & $3{,}1\times10^6$ & peso $\alpha$ por consulta; dois codificadores \\
+MUST$^{\mathrm{c}}$ \cite{wang2024must} & I & --- & F & L & --- & $1{,}6\times10^7$ & pesos aprendidos; CLIP; objeto-alvo rotulado \\
+RoarGraph$^{\mathrm{c}}$ \cite{chen2024roargraph} & I & --- & X & E & --- & $10^7$ & texto--imagem custa $\sim$9$\times$ mais visitas no HNSW \\
+ACORN$^{\mathrm{c}}$ \cite{patel2024acorn} & I & --- & --- & E & --- & $2{,}5\times10^7$ & predicados sobre \textit{embeddings} CLIP (LAION) \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Qualidade e relevância (QR4)}} \\
+\textit{Semantic recall} \cite{kuffo2026semantic} & I & --- & --- & J & --- & $8{,}8\times10^6$ & julgador LLM; validado só em texto \\
+Iceberg$^{\mathrm{c}}$ \cite{chen2026iceberg} & I & --- & --- & L & --- & $10^8$ & ImageNet, Glint360K; ranking diverge do \textit{recall} \\
+Dimitropoulos e Mamoulis$^{\mathrm{a,c}}$ \cite{dimitropoulos2026} & I & --- & --- & L & --- & $\sim10^5$ & MNIST, CIFAR-10; precisão por rótulo estável \\
+Elliott e Clark \cite{elliott2024} & I & --- & X & E, L & --- & n.i. & índice construído de uma vez; a ordem de inserção muda o \textit{recall} em até 12 p.p.; nDCG e \textit{recall} com correlação 0,71; imagens de produtos com CLIP; tamanho dos acervos não informado no texto \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{Ajuste (QR5)}} \\
+VDTuner$^{\mathrm{c}}$ \cite{yang2024vdtuner} & M & --- & --- & E & I+S & n.i. & otimização bayesiana multiobjetivo no Milvus \\
+PGTuner$^{\mathrm{a,c}}$ \cite{duan2025pgtuner} & I & --- & --- & E & I & n.i. & cenário de crescimento da base; tempo real fora do escopo \\
+FastPGT$^{\mathrm{a,c}}$ \cite{zhou2026fastpgt} & I & --- & --- & E & I & n.i. & só parâmetros de construção do grafo \\
+Esmat et al.$^{\mathrm{a,c}}$ \cite{esmat2026} & M & --- & X & n.i. & I+$\alpha$ & $10^6$ & agente LLM; recuperação texto--imagem (HICO-DET); SIFT1M e GLDv2 \\
+\bottomrule
+\end{tabular}
+
+\vspace{4pt}
+\parbox{\textwidth}{\footnotesize Nível: I = índice; M = motor ou banco vetorial completo. Atualização: Q = qualidade medida depois de inserções e remoções; C = só custo (vazão, latência); --- = não avaliada. Multimodal: X = consulta cruzada (por exemplo, texto sobre imagens); F = fusão de modalidades. Qualidade: E = contra o vizinho exato; L = contra rótulos da tarefa ou por nDCG (ganho cumulativo descontado normalizado); J = por julgador automático (modelo de linguagem de grande porte, LLM). Ajuste: I = parâmetros de índice; S = parâmetros de sistema. n.i. = não informado no material lido. $^{\mathrm{a}}$\textit{Preprint}. $^{\mathrm{b}}$Lido só o resumo. $^{\mathrm{c}}$Lido por trechos. $^{\mathrm{d}}$\textit{Recall} medido nas respostas do \textit{cache} de resultados, com remoções simuladas no \textit{cache}.}
+\end{table*}
+
+\subsection{Síntese por questão de revisão}
+
+\subsubsection{QR1 -- Índices e escala}
+O campo convergiu para três estratégias de escala: compressão por quantização com GPU \cite{johnson2021faiss}, grafos hierárquicos em memória \cite{malkov2020hnsw} e grafos em SSD com vetores comprimidos em memória \cite{subramanya2019diskann}. Os estudos centrais da QR1 chegam a $10^9$ vetores (Tabela~\ref{tab:centrais}), e 39 registros do mapa mencionam escala de bilhões no resumo. A principal convergência é que \emph{nenhum índice é melhor em todos os cenários}: a comparação de 12 índices em grafo mostra que o ranking muda com os dados, a escala e o hardware \cite{azizi2025}, o que repete achados de revisões anteriores \cite{wang2021survey,li2020ann}. A divergência é metodológica: as comparações entre famílias são em geral indiretas (versões, hardware e configurações diferentes), e a avaliação é feita no índice isolado, construído uma vez. O ANN-Benchmarks, referência da área, também avalia o índice estático \cite{aumuller2020}.
+
+\subsubsection{QR2 -- Atualização do acervo}
+Depois do motor completo, é o eixo que mais cresceu (Fig.~\ref{fig:periodos}; de 4\% para 18\% dos registros), e há uma divisão nítida por nível. No nível do índice, a qualidade depois de inserções e remoções é medida contra o vizinho exato do conjunto vigente, com protocolos variados: ciclos de fusão em SSD até $8\times10^8$ pontos \cite{singh2021freshdiskann}, atualização local de partições até $10^9$ \cite{xu2023spfresh}, rodadas de remoção e reinserção e janela deslizante até $10^8$ \cite{liu2025wolverine}, lotes isolados de 10\% e 20\% \cite{jiang2025digra}, a trilha de fluxo contínuo do Big-ANN \cite{simhadri2025bigann} e fluxos com deriva \cite{wang2026candor}. A manutenção adaptativa do índice também é tratada: o Quake ajusta a partição do índice e o esforço de busca para manter o \textit{recall}-alvo em cargas dinâmicas \cite{mohoney2025quake}, o Ada-IVF mantém índices de arquivo invertido de forma incremental \cite{mohoney2024adaivf}, e a fusão de índices HNSW, operação de atualização em bancos vetoriais, é avaliada pela qualidade do índice resultante \cite{jin2026hnswmerger}; os três medem a qualidade no índice (Quake e Ada-IVF, por \textit{recall} contra o vizinho exato; o HNSW-Merger só foi visto pelo resumo). Esses estudos mostram que só marcar as remoções, sem reparar o grafo, reduz a vazão a cerca de 25\% \cite{liu2025wolverine}, e que nenhum algoritmo mantém \textit{recall}, vazão e custo de atualização ao mesmo tempo em fluxos dinâmicos \cite{wang2026candor}.
+
+No nível do motor, a atualização aparece, em geral, como custo. O GaussDB-Vector mede a queda de vazão sob atualização, mas não o \textit{recall} depois dela \cite{sun2025gaussdb}; o \textit{benchmark} de quatro sistemas (FAISS, Milvus, Qdrant e pgvector) com imagens mede o tempo de inserção, atualização e remoção, mas calcula o \textit{recall} antes dessas operações e em até $5\times10^4$ vetores \cite{ramasubbareddy2026}; sistemas para fluxo contínuo, como o VStream, relatam eficiência de consulta e uso de recursos \cite{vstream2025}. A exceção parcial mais próxima é o Aker, um \textit{cache} aproximado de resultados integrado ao pgvector \cite{aker2026}. Na leitura completa, ele mede o \textit{recall}@10 depois de inserir 5\% de vetores novos e de remover de 5\% a 25\% dos objetos-vizinho do \textit{cache}, em $10^6$ vetores de 100 dimensões, e a queda fica em até 2 pontos percentuais ao longo das taxas de remoção (12,3 no método de comparação). Duas ressalvas limitam o alcance: o \textit{recall} é medido nas respostas servidas pelo \textit{cache}, e o texto não reporta o \textit{recall} do índice do pgvector depois das atualizações; e a referência continua sendo o vizinho exato, com dados de texto e sem consultas multimodais. A segunda exceção parcial é o Azure Cosmos DB, que integra o DiskANN a um banco operacional e mede a estabilidade do \textit{recall}@10 ao longo de sequências longas de inserção e remoção, em até $10^7$ vetores de texto \cite{cosmos2025}. O TTVI, índice para bancos relacionais, relata (pelo resumo) \textit{recall} comparável ao do IVFFlat depois de lotes de inserção, em dados sintéticos \cite{ttvi2026}. Esses estudos mostram que a qualidade sob atualização já começa a ser medida dentro de motores, mas sempre contra o vizinho exato e sem relevância nem multimodalidade.
+
+\subsubsection{QR3 -- Consultas multimodais}
+A multimodalidade aparece em duas formas. A \emph{consulta cruzada}, em que o texto busca imagens no espaço do CLIP, desloca a distribuição das consultas em relação à base: o HNSW precisa de cerca de nove vezes mais visitas para o mesmo \textit{recall} em consultas texto--imagem \cite{chen2024roargraph}, e trilhas fora da distribuição já fazem parte dos \textit{benchmarks} \cite{simhadri2025bigann}. A \emph{fusão}, que combina vetores de modalidades diferentes por um peso, mostra que índices construídos com peso fixo perdem qualidade quando o peso muda \cite{yin2025deg}, e há fusão com pesos aprendidos em até $1{,}6\times10^7$ objetos \cite{wang2024must}. No nível do motor, \textit{benchmarks} recentes passaram a incluir consultas compostas multimodais \cite{bigvectorbench2025}. Em quase todos esses estudos, o acervo é estático. Na codificação automática, a interseção entre multimodalidade e atualização tem dois registros: o PQR-Search, \textit{preprint} que mede o \textit{recall} por consulta, com consultas de texto sobre imagens, no nível do índice \cite{loh2026pqr}, e o PGTuner, que entra só pelo termo \textit{out-of-distribution}, referente à deriva dos dados e não à multimodalidade \cite{duan2025pgtuner}. A extração aprofundada acrescenta o DIGRA e o Big-ANN'23, que combinam atualização com consultas de texto sobre imagens, também no nível do índice e contra o vizinho exato \cite{jiang2025digra,simhadri2025bigann}. Nenhum estudo combina a fusão de modalidades com atualização, e nenhum está no nível do motor.
+
+\subsubsection{QR4 -- Qualidade e relevância}
+O padrão quase universal é o \textit{recall}@$K$ contra a busca exata, que mede proximidade geométrica, e não relevância para quem consulta. Só 5 registros do mapa (1\%) foram codificados com relevância; na leitura dos resumos, quatro medem de fato qualidade contra rótulos ou julgamentos. Como o dicionário não marcou três estudos centrais que medem contra rótulos (MUST, Dimitropoulos e Mamoulis e Elliott e Clark), o valor 5 é um piso. Os estudos centrais mostram por que isso importa: em imagens, o ranking dos métodos pela recuperação de rótulos diverge do ranking por \textit{recall} e latência \cite{chen2026iceberg}; a precisão por rótulo fica estável mesmo quando o \textit{recall} cai de 1,0 para 0,4 \cite{dimitropoulos2026}; e, em texto, o nDCG (ganho cumulativo descontado normalizado) tem correlação de 0,71 com o \textit{recall} e troca posições no ranking de modelos \cite{elliott2024}. O \textit{semantic recall} propõe um julgador automático que identifica, entre os vizinhos exatos, os realmente relevantes, mas foi validado só em texto \cite{kuffo2026semantic}. Um sistema SQL distribuído reporta \textit{recall} contra rótulos em até $2\times10^9$ vetores e três modalidades \cite{presto2026}. Nenhum dos 40 registros de atualização, revisados um a um (Seção~\ref{sec:metodo}), mede relevância além do vizinho exato, e nenhum dos estudos centrais de relevância avalia atualização. O caso mais próximo é o de Elliott e Clark, que variam a ordem de inserção de um HNSW e medem \textit{recall} e nDCG, mas sobre um índice construído de uma vez, sem inserções ou remoções depois da construção \cite{elliott2024}.
+
+\subsubsection{QR5 -- Ajuste de parâmetros}
+\label{sec:qr5}
+O ajuste concentra três quartos de sua produção em 2025--2026 (22 dos 29 registros). Ele se divide em três linhas: (i) ajuste por consulta, que adapta o esforço de busca a cada consulta para atingir um \textit{recall} alvo; (ii) ajuste de parâmetros de construção e de busca de grafos \cite{duan2025pgtuner,zhou2026fastpgt}; e (iii) ajuste de sistema, em que o VDTuner otimiza, no Milvus, o tipo de índice, parâmetros de índice e parâmetros de sistema por otimização bayesiana multiobjetivo \cite{yang2024vdtuner}. Os quatro registros que acumulam três ou mais eixos são de ajuste ou de atualização: um estudo de reprodução do MINT, que ajusta índices em bancos com vários vetores por registro \cite{mint2026}; o PQR-Search \cite{loh2026pqr}; o PGTuner \cite{duan2025pgtuner}; e um agente de modelo de linguagem de grande porte (LLM) que ajusta parâmetros de índice e um peso de reordenação entre codificadores em recuperação texto--imagem \cite{esmat2026}. Três deles vêm da fonte C, guiada pela lacuna, e a marcação automática de vários eixos nem sempre corresponde à extração aprofundada: o PQR-Search é marcado em quatro eixos pelo vocabulário do título e do resumo (\textit{dynamic vector databases}, \textit{tuned}), mas opera no nível do índice, e o PGTuner é marcado como multimodal só pelo termo \textit{out-of-distribution}. A manutenção adaptativa do índice sob atualização (Quake e Ada-IVF, QR2) ajusta a estrutura e o esforço de busca para um \textit{recall}-alvo, mas não inclui fusão de modalidades nem relevância. Nos textos lidos, nenhum ajustador coloca explicitamente a política de atualização e compactação do motor no espaço de ajuste (o VDTuner ajusta tamanho e selagem de segmento, mas não menciona compactação, remoção nem atualização \cite{yang2024vdtuner}), só um inclui um peso entre modalidades, e nenhum compara o ajuste isolado de cada dimensão, o ajuste em sequência e o ajuste conjunto sob o mesmo orçamento de avaliações; o estudo que ajusta índice e peso de reordenação juntos associa o ganho ao acoplamento entre parâmetros, mas não o mede diretamente nem compara os três procedimentos \cite{esmat2026}.
+
+\section{Discussão}
+\label{sec:discussao}
+
+\subsection{Achados principais}
+O mapa responde à questão geral em três pontos. Primeiro, cada eixo tem literatura própria e crescente, e o crescimento recente se concentra no sistema completo e na carga dinâmica (Fig.~\ref{fig:periodos}). Segundo, há uma divisão por nível que atravessa as QR: a qualidade depois de atualizações, a fusão de modalidades e a relevância além do vizinho exato são estudadas no índice (com as exceções parciais do \textit{cache} do Aker e do Azure Cosmos DB); o motor completo é estudado quanto a custo, persistência e filtragem. Terceiro, as combinações entre eixos são raras, e a combinação \emph{atualização}~$\times$~\emph{relevância} não aparece na codificação dos 368 registros (Fig.~\ref{fig:cooc}) nem na revisão manual dos 40 registros de atualização.
+
+A lacuna, portanto, não é a ausência de um eixo, mas a \emph{combinação} de eixos no nível do motor. Ela se formula assim: em motores vetoriais completos e com acervos de imagens, como a qualidade da recuperação, medida por relevância e não só pela coincidência com a busca exata, muda depois de inserções e remoções, com consultas por imagem, por texto e combinadas, e como a configuração de índice, fusão e atualização deve ser ajustada em conjunto? Essa formulação é mais estreita que ``ninguém mede a qualidade sob atualização'', afirmação que a literatura de índices refuta \cite{singh2021freshdiskann,xu2023spfresh,liu2025wolverine,jiang2025digra}, e por isso é mais defensável.
+
+\subsection{Implicações para a pesquisa}
+Três implicações seguem do mapa. (i) Estudos de atualização no nível do motor deveriam medir a qualidade ao longo do fluxo, e não só a vazão, adotando protocolos já estabelecidos no nível do índice, como a trilha de fluxo contínuo do Big-ANN \cite{simhadri2025bigann}. (ii) A avaliação deveria usar ao menos uma referência de relevância independente do vizinho exato (rótulos da tarefa ou julgador validado), dado que o ranking dos métodos muda conforme a referência \cite{chen2026iceberg,elliott2024}. (iii) O espaço de ajuste dos ajustadores automáticos pode ser ampliado para incluir a fusão de modalidades e a política de atualização e compactação, que, nos textos lidos, não aparecem explicitamente no espaço de ajuste \cite{yang2024vdtuner}. A dissertação a que esta revisão se vincula se posiciona nessa interseção, comparando o ajuste isolado, em sequência e conjunto dessas dimensões em motores completos, sob o mesmo orçamento. Como a literatura mapeada chega a $10^9$ vetores, mas a comparação controlada exige um gabarito de relevância rotulado, a dissertação testa a hipótese em escala controlada ($10^5$ imagens, com gabarito) e confirma custo e \textit{recall} contra a busca exata em $10^6$ e mede só o custo em $10^7$: a revisão situa o contexto de larga escala, e o experimento isola o efeito do ajuste.
+
+\subsection{Comparação com revisões anteriores}
+As revisões de índices em grafo \cite{wang2021survey} e de quantização \cite{matsui2018pq} e os estudos experimentais \cite{li2020ann,azizi2025} cobrem a QR1 em profundidade, mas no índice estático. As revisões de bancos vetoriais \cite{pan2024survey,taipalus2024,xie2026advances} descrevem arquitetura, consulta e filtragem e apontam a atualização como desafio, sem mapear como ela é avaliada. A revisão de busca filtrada \cite{chronis2025filtered} cobre um eixo vizinho (atributos), que este mapa mostra ser o mais estudado entre os eixos considerados (81 registros). A contribuição desta revisão é o cruzamento dos eixos e a separação entre os níveis de índice e de motor.
+
+\subsection{Limitações}
+\begin{itemize}
+\item \textbf{Busca.} Uma única base, com filtros de tipo e área que deixaram de fora 16 dos 35 estudos dirigidos. As fontes B e C compensam em parte, mas a fonte C foi guiada pela lacuna já conhecida, o que pode favorecer sua confirmação; a busca de refutação foi feita para atenuar esse viés. O ano de 2026 está incompleto.
+\item \textbf{Seleção e extração.} Um único revisor, sem dupla checagem independente. A fonte C entra sem triagem e gera três dos quatro registros com três ou mais eixos, o que, se algo, aumenta o número de combinações encontradas e é conservador para a afirmação de lacuna; a precisão da inclusão foi de cerca de 90\% (72 de 80 nas duas amostras), de modo que o mapa deve conter algumas inclusões indevidas. A codificação dos eixos foi automática, com concordância moderada para atualização ($\kappa = 0{,}55$; a regra superestima na amostra e deixa passar registros na varredura) e substancial para os demais; 20\% dos registros não têm resumo e foram codificados só por título e palavras-chave. O eixo relevância é raro demais para que a amostra estimasse sua concordância, e cada amostra tem só 40 registros, de modo que os $\kappa$ têm incerteza ampla.
+\item \textbf{Profundidade.} Dos 28 estudos centrais, 13 foram lidos por trechos e 1 só pelo resumo, e 6 são \textit{preprints}. O estudo de Turan et al.\ \cite{turan2026}, de acesso fechado, foi lido só pelo resumo; o Aker \cite{aker2026}, citado como exceção, foi lido por inteiro. A revisão manual dos 40 registros de atualização usou o resumo em 25 casos e só título e palavras-chave em 3.
+\item \textbf{Protocolo.} Não houve registro prévio, e a revisão é parcial, como previsto para o prazo da disciplina; as contagens devem ser lidas como mapa, e não como estimativa da prevalência na literatura.
+\end{itemize}
+
+\section{Conclusão}
+\label{sec:conclusao}
+Esta revisão de escopo mapeou 368 estudos sobre índices de busca aproximada e bancos de dados vetoriais e analisou 28 em profundidade. O campo cresce depressa e se desloca do índice isolado para o motor completo sob carga dinâmica, mas os eixos que importam para a recuperação multimodal de imagens em larga escala (atualização, multimodalidade, relevância e ajuste) são estudados em separado e em níveis diferentes. A qualidade depois de atualizações é medida no índice e contra o vizinho exato; nos motores, a atualização é em geral custo, salvo o \textit{cache} do Aker e o Azure Cosmos DB; a relevância além do vizinho exato é rara e estática; e os ajustadores só incluem a fusão em uma exceção e não incluem a política de atualização. A lacuna é a combinação desses eixos no nível do motor. Como próximos passos, a leitura completa dos estudos lidos por trechos e do estudo de Turan et al.\ e uma revisão sistemática focada na pergunta sobre qualidade sob atualização em motores completos, agora delimitada por este mapa, consolidariam a evidência.
+
+\section*{Disponibilidade dos dados}
+Os registros, as decisões de triagem, a codificação, as amostras de validação e os \textit{scripts} que reproduzem todas as contagens e figuras estão no arquivo suplementar que acompanha esta entrega (\textit{scripts} em Python, etapas 01 a 06, incluindo a auditoria numérica, e as planilhas da revisão manual e da varredura dos registros de atualização). Uma versão pública, com identificador persistente, será depositada em eventual submissão.
+
+\section*{Financiamento e conflito de interesses}
+O autor não recebeu financiamento específico para este trabalho e declara não haver conflito de interesses.
+
+\section*{Agradecimentos}
+O autor usou assistentes de IA generativa (Claude, da Anthropic) no apoio à escrita dos \textit{scripts} de coleta, triagem e codificação e à redação do texto, e um comitê de assistentes de IA (Claude, Antigravity e Codex) para revisar versões do texto e conferir os números. Os critérios, as decisões de triagem revisadas manualmente, a codificação das amostras de validação e a interpretação dos resultados são de responsabilidade do autor.
+
+\bibliographystyle{IEEEtran}
+\bibliography{referencias}
+
+\begin{IEEEbiographynophoto}{Ronen R. S. Filho}
+é mestrando do Programa de Pós-Graduação em Sistemas Mecatrônicos (PPMEC) da Universidade de Brasília, onde pesquisa a configuração de bancos de dados vetoriais para recuperação multimodal de imagens em larga escala. Atua como especialista em análise de sistemas no setor público e tem pós-graduação em inteligência artificial aplicada e pós-graduação em inteligência artificial generativa.
+\end{IEEEbiographynophoto}
+
+\EOD
+
+\end{document}

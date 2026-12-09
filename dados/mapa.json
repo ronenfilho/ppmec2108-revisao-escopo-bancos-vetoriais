@@ -1,0 +1,139 @@
+{
+ "n_incluidos": 368,
+ "familias": {
+  "grafo": 139,
+  "partição": 82,
+  "quantização": 107,
+  "hashing": 77,
+  "árvore": 47
+ },
+ "dimensoes": {
+  "motor": 55,
+  "atualização": 40,
+  "multimodal": 25,
+  "filtro": 81,
+  "relevância": 5,
+  "ajuste": 29,
+  "imagem": 75,
+  "hardware": 134
+ },
+ "tipos": {
+  "revisão": 15,
+  "benchmark": 81
+ },
+ "escala": {
+  "0": 311,
+  "9": 39,
+  "6": 13,
+  "8": 4,
+  "7": 1
+ },
+ "por_ano": {
+  "2012": 1,
+  "2013": 2,
+  "2014": 1,
+  "2015": 3,
+  "2016": 20,
+  "2017": 12,
+  "2018": 19,
+  "2019": 26,
+  "2020": 18,
+  "2021": 23,
+  "2022": 32,
+  "2023": 16,
+  "2024": 33,
+  "2025": 85,
+  "2026": 77
+ },
+ "com_resumo": 294,
+ "pares": {
+  "atualização+multimodal": 2,
+  "atualização+motor": 6,
+  "atualização+relevância": 0,
+  "atualização+ajuste": 5,
+  "multimodal+motor": 8,
+  "multimodal+relevância": 1,
+  "multimodal+ajuste": 4,
+  "motor+relevância": 1,
+  "motor+ajuste": 8,
+  "relevância+ajuste": 1
+ },
+ "triplas": {
+  "atualização+multimodal+motor": 1,
+  "atualização+multimodal+relevância": 0,
+  "atualização+multimodal+ajuste": 2,
+  "atualização+motor+relevância": 0,
+  "atualização+motor+ajuste": 1,
+  "atualização+relevância+ajuste": 0,
+  "multimodal+motor+relevância": 0,
+  "multimodal+motor+ajuste": 3,
+  "multimodal+relevância+ajuste": 0,
+  "motor+relevância+ajuste": 0
+ },
+ "combinacoes": {
+  "nenhum": 244,
+  "motor": 36,
+  "atualização": 30,
+  "ajuste": 16,
+  "multimodal": 15,
+  "atualização+motor": 5,
+  "motor+ajuste": 5,
+  "multimodal+motor": 5,
+  "atualização+ajuste": 3,
+  "multimodal+motor+ajuste": 2,
+  "relevância": 2,
+  "relevância+ajuste": 1,
+  "motor+relevância": 1,
+  "multimodal+relevância": 1,
+  "atualização+multimodal+motor+ajuste": 1,
+  "atualização+multimodal+ajuste": 1
+ },
+ "titulos_tripla_ou_mais": [
+  "Implementation and experimental evaluation of mint for workload-aware approximate nearest neighbor index tuning in multi-vector databases",
+  "Per-Query Recall Guarantees for Approximate Nearest Neighbor Search in Dynamic Vector Databases",
+  "PGTuner: An Efficient Framework for Automatic and Transferable Configuration Tuning of Proximity Graphs",
+  "LLM-Guided ANN Index Optimization for Human-Object Interaction Retrieval"
+ ],
+ "periodos": {
+  "2016-2019": {
+   "n": 77,
+   "atualização": 3,
+   "multimodal": 1,
+   "motor": 1,
+   "relevância": 0,
+   "ajuste": 1,
+   "filtro": 9,
+   "hardware": 21
+  },
+  "2020-2022": {
+   "n": 73,
+   "atualização": 4,
+   "multimodal": 0,
+   "motor": 5,
+   "relevância": 0,
+   "ajuste": 1,
+   "filtro": 10,
+   "hardware": 24
+  },
+  "2023-2024": {
+   "n": 49,
+   "atualização": 4,
+   "multimodal": 5,
+   "motor": 10,
+   "relevância": 0,
+   "ajuste": 4,
+   "filtro": 9,
+   "hardware": 15
+  },
+  "2025-2026": {
+   "n": 162,
+   "atualização": 29,
+   "multimodal": 19,
+   "motor": 39,
+   "relevância": 5,
+   "ajuste": 22,
+   "filtro": 53,
+   "hardware": 74
+  }
+ }
+}

@@ -1,0 +1,41 @@
+chave,titulo,inclusao_correta,atualização,multimodal,motor,relevância,ajuste
+10.53022/oarjet.2024.7.1.0043,Vector Databases,1,0,0,1,0,0
+10.1145/3769843,WoW: A Window-to-Window Incremental Index for Range-Filtering Approximate Nearest Neighbor Search,1,1,0,0,0,0
+10.14778/3836663.3836701,GPU-Native Approximate Nearest Neighbor Search with IVF-RaBitQ: Fast Index Build and Search,1,0,0,0,0,0
+10.1609/aaai.v31i1.11204,Boosting Complementary Hash Tables for Fast Nearest Neighbor Search,1,0,0,0,0,0
+10.1145/3793926,Achieving Low-Latency Graph-Based Vector Search via Aligning Best-First Search Algorithm with SSD,1,0,0,0,0,0
+10.1109/tpami.2021.3067706,"High Dimensional Similarity Search with Satellite System Graph: Efficiency, Scalability, and Unindexed Query Compatibility",1,0,0,0,0,0
+10.3390/signals2020021,Efficient Retrieval of Music Recordings Using Graph-Based Index Structures,1,0,0,0,0,0
+10.55164/ajstr.v25i3.247183,Improving Cluster-Based Index Structure for Approximate Nearest Neighbor Graph Search by Deep Learning-Based Hill-Climbing,1,0,0,0,0,0
+10.48550/arxiv.2602.11573,Fast Tuning the Index Construction Parameters of Proximity Graphs in Vector Databases,1,0,0,0,0,1
+10.1109/tmm.2017.2692181,Generalized Residual Vector Quantization and Aggregating Tree for Large Scale Search,1,0,0,0,0,0
+10.1134/s105466182570141x,Hybrid Block Balanced Searches for Nearest Neighbors,1,0,0,0,0,0
+10.1145/3802125,VecBench: A Controllable Benchmark for Filtered Vector Search: [Experiments & Analysis],1,0,0,0,0,0
+10.1145/3837111,Exploiting Structural Properties for Efficient Constraint-Aware HNSW Hyperparameter Tuning,1,0,0,0,0,1
+10.1145/3786639,Distribution-Aware Exploration for Adaptive HNSW Search,1,0,0,0,0,1
+10.1109/tpami.2019.2902391,Online Nearest Neighbor Search Using Hamming Weight Trees,1,1,0,0,0,0
+10.3390/math12233787,Optimizing Euclidean Distance Computation,0,0,0,0,0,0
+10.14778/3712221.3712244,Efficient Data-Aware Distance Comparison Operations for High-Dimensional Approximate Nearest Neighbor Search,1,0,0,0,0,0
+hm-ann: efficient billion-point nearest neighbor search on h,HM-ANN: Efficient Billion-Point Nearest Neighbor Search on Heterogeneous Memory.,1,0,0,0,0,0
+10.14778/3397230.3397240,VHP,1,0,0,0,0,0
+10.1109/icde53745.2022.00268,Fast Adaptive Similarity Search through Variance-Aware Quantization,1,0,0,0,0,0
+10.1109/icde53745.2022.00233,LAN: Learning-based Approximate k-Nearest Neighbor Search in Graph Databases,0,0,0,0,0,0
+10.1145/3725325,MIRAGE-ANNS: Mixed Approach Graph-based Indexing for Approximate Nearest Neighbor Search,1,0,0,0,0,0
+10.14778/3748191.3748212,Accelerating Approximate Nearest Neighbor Search in Hierarchical Graphs: Efficient Level Navigation with Shortcuts,1,0,0,0,0,0
+10.3390/electronics11142236,Approximate Nearest Neighbor Search Using Enhanced Accumulative Quantization,1,0,0,0,0,0
+10.1109/tifs.2025.3553067,On the Vulnerability of Retrieval in High Intrinsic Dimensionality Neighborhood,1,0,0,0,0,0
+10.1155/2018/3702808,On Detecting and Removing Superficial Redundancy in Vector Databases,0,0,0,0,0,0
+10.1109/mdm55031.2022.00045,Optimizing Graph-based Approximate Nearest Neighbor Search: Stronger and Smarter,1,0,0,0,0,0
+10.37547/tajmei/volume07issue07-13,Fault-tolerant replication in vector search systems,1,0,0,1,0,0
+10.1109/tkde.2022.3231781,Cover Trees Revisited: Exploiting Unused Distance and Direction Information,1,0,0,0,0,0
+10.1145/3769786,Efficient Approximate Nearest Neighbor Search via Hemi-Sphere Centroids Graph,1,0,0,0,0,0
+10.1145/3769783,Dynamically Detect and Fix Hardness for Efficient Approximate Nearest Neighbor Search,1,0,1,0,0,0
+10.21105/joss.08033,"WunDeeDB.jl: An easy to use, zero config, WAL, SQLite backend vector database",1,0,0,1,0,0
+10.14778/3828612.3828627,Aker: Density-Aware Approximate Caching for Vector Search,1,0,0,0,0,0
+10.1145/3749160,DARTH: Declarative Recall Through Early Termination for Approximate Nearest Neighbor Search,1,0,0,0,0,1
+10.1145/3820381,Fast Vector Search via Two-Step Binary Prefiltering and SIMD-Accelerated Rescoring,1,0,0,0,0,0
+10.1109/tpami.2019.2925347,Asymmetric Mapping Quantization for Nearest Neighbor Search,1,0,0,0,0,0
+10.3390/info17060561,PGformer: Fusing Kernelized Transformers and GCNs for Automated Proximity Graph Parameter Configuration,1,0,0,0,0,1
+10.1109/tkde.2026.3709125,Versatile Sketch-Based Attribute Filtering for Hybrid Vector Search,1,0,0,0,0,0
+10.1145/3639324,SeRF: Segment Graph for Range-Filtering Approximate Nearest Neighbor Search,1,0,0,0,0,0
+10.3390/app152111540,Reference-Vector Removed Product Quantization for Approximate Nearest Neighbor Search,1,0,0,0,0,0

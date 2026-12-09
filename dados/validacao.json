@@ -1,0 +1,110 @@
+{
+ "amostra1_calibracao": {
+  "n": 40,
+  "inclusao_correta": 37,
+  "atualização": {
+   "manual": 2,
+   "auto": 6,
+   "acordo": 0.9,
+   "kappa": 0.459,
+   "divergencias": [
+    11,
+    13,
+    28,
+    32
+   ]
+  },
+  "multimodal": {
+   "manual": 1,
+   "auto": 1,
+   "acordo": 1.0,
+   "kappa": 1.0,
+   "divergencias": []
+  },
+  "motor": {
+   "manual": 3,
+   "auto": 7,
+   "acordo": 0.9,
+   "kappa": 0.553,
+   "divergencias": [
+    8,
+    20,
+    25,
+    32
+   ]
+  },
+  "relevância": {
+   "manual": 0,
+   "auto": 1,
+   "acordo": 0.975,
+   "kappa": 0.0,
+   "divergencias": [
+    34
+   ]
+  },
+  "ajuste": {
+   "manual": 5,
+   "auto": 5,
+   "acordo": 0.95,
+   "kappa": 0.771,
+   "divergencias": [
+    5,
+    13
+   ]
+  }
+ },
+ "amostra2_validacao": {
+  "n": 40,
+  "inclusao_correta": 35,
+  "atualização": {
+   "manual": 5,
+   "auto": 8,
+   "acordo": 0.875,
+   "kappa": 0.545,
+   "divergencias": [
+    0,
+    10,
+    18,
+    36,
+    38
+   ]
+  },
+  "multimodal": {
+   "manual": 2,
+   "auto": 1,
+   "acordo": 0.975,
+   "kappa": 0.655,
+   "divergencias": [
+    32
+   ]
+  },
+  "motor": {
+   "manual": 6,
+   "auto": 6,
+   "acordo": 0.95,
+   "kappa": 0.804,
+   "divergencias": [
+    17,
+    28
+   ]
+  },
+  "relevância": {
+   "manual": 0,
+   "auto": 0,
+   "acordo": 1.0,
+   "kappa": null,
+   "divergencias": []
+  },
+  "ajuste": {
+   "manual": 5,
+   "auto": 6,
+   "acordo": 0.925,
+   "kappa": 0.684,
+   "divergencias": [
+    25,
+    32,
+    39
+   ]
+  }
+ }
+}
